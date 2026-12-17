@@ -1,0 +1,87 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\usepackage{amsmath,booktabs,tabularx,array,ragged2e,colortbl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{fancyvrb}
+\usepackage[absolute,overlay]{textpos}
+\renewcommand{\familydefault}{\sfdefault}
+\usefonttheme{professionalfonts}
+\definecolor{Blue}{HTML}{2B5783}
+\definecolor{MidBlue}{HTML}{5C86B1}
+\definecolor{Ink}{HTML}{202D3A}
+\definecolor{Muted}{HTML}{596774}
+\definecolor{Pale}{HTML}{EDF3F7}
+\definecolor{Line}{HTML}{BDCEDD}
+\definecolor{Green}{HTML}{277C63}
+\definecolor{Red}{HTML}{AF493F}
+\definecolor{Teal}{HTML}{167C80}
+\definecolor{Gold}{HTML}{BE8529}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Blue}
+\setbeamercolor{frametitle}{fg=Ink}
+\setbeamercolor{block title}{fg=Blue,bg=Pale}
+\setbeamercolor{block body}{fg=Ink,bg=Pale}
+\setbeamercolor{code}{fg=Ink,bg=Pale}
+\setbeamerfont{frametitle}{size=\fontsize{17}{20},series=\bfseries}
+\setbeamerfont{block title}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+% The slide is 16 x 9 cm. Every panel sits on this shared grid.
+\newcommand{\GridLeft}{.80cm}
+\newcommand{\GridRight}{8.20cm}
+\newcommand{\GridWidth}{14.40cm}
+\newcommand{\GridHalf}{7.00cm}
+\newcommand{\GridTop}{1.65cm}
+\newcommand{\GridSummary}{7.03cm}
+\textblockorigin{0cm}{0cm}
+\setbeamersize{text margin left=\GridLeft,text margin right=\GridLeft}
+\setbeamertemplate{frametitle}{%
+  \begin{textblock*}{\GridWidth}(\GridLeft,.37cm)
+    \raggedright\usebeamerfont{frametitle}\strut\insertframetitle\par
+  \end{textblock*}%
+  \begin{textblock*}{\GridWidth}(\GridLeft,1.29cm)
+    {\color{Line}\hrule width \GridWidth height .45pt}
+  \end{textblock*}}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hfil{\color{Muted}\fontsize{7}{8}\selectfont\insertframenumber}\hspace*{\GridLeft}}%
+  \vskip.26cm}
+\newenvironment{pane}[3]{%
+  \begin{textblock*}{#3}(#1,#2)%
+  \raggedright\fontsize{9.8}{12.6}\selectfont
+  \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}%
+  \hyphenpenalty=10000\exhyphenpenalty=10000\relax
+}{\par\end{textblock*}}
+\newenvironment{leftpane}{\begin{pane}{\GridLeft}{\GridTop}{\GridHalf}}{\end{pane}}
+\newenvironment{rightpane}{\begin{pane}{\GridRight}{\GridTop}{\GridHalf}}{\end{pane}}
+\newenvironment{widepane}{\begin{pane}{\GridLeft}{\GridTop}{\GridWidth}}{\end{pane}}
+\newcommand{\panelhead}[1]{\par{\color{Blue}\fontsize{10.1}{12.5}\selectfont\bfseries\strut #1\par}\vspace{.12cm}}
+\newcommand{\fieldgap}{\par\vspace{.30cm}}
+\newcommand{\smallbody}{\fontsize{9.25}{12}\selectfont}
+\newcommand{\captionbody}{\fontsize{9.2}{11.7}\selectfont}
+\newenvironment{summaryband}{%
+  \begin{pane}{\GridLeft}{\GridSummary}{\GridWidth}%
+  {\color{Line}\hrule height .4pt}\vspace{.14cm}
+}{\end{pane}}
+\newcommand{\takeaway}[1]{{\color{Blue}\fontsize{10.2}{12.8}\selectfont\bfseries #1\par}}
+\newenvironment{slideitems}{%
+  \begin{list}{\textcolor{Blue}{\small\textbullet}}{%
+    \setlength{\leftmargin}{.42cm}\setlength{\labelwidth}{.20cm}%
+    \setlength{\labelsep}{.13cm}\setlength{\itemsep}{.11cm}%
+    \setlength{\topsep}{0pt}\setlength{\parsep}{0pt}\setlength{\partopsep}{0pt}}%
+}{\end{list}}
+\newcommand{\promptitem}[2]{\par\hangindent=.48cm\hangafter=1
+  \makebox[.48cm][l]{\textcolor{Blue}{\bfseries #1.}}#2\par}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.23}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\hc}[1]{\textcolor{white}{\textbf{#1}}}
+\newcommand{\nei}{\textcolor{Blue}{\textbf{NOT ENOUGH INFO}}}
+\newcommand{\supp}{\textcolor{Green}{\textbf{SUPPORTS}}}
+\newcommand{\refu}{\textcolor{Red}{\textbf{REFUTES}}}
+\tikzset{box/.style={draw=Line,fill=Pale,rounded corners=1pt,align=center,inner sep=7pt,font=\small},
+ flow/.style={-{Stealth[length=2mm]},thick,draw=MidBlue}}
+\setbeameroption{hide notes}

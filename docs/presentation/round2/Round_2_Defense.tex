@@ -1,0 +1,284 @@
+\input{theme.tex}
+\hypersetup{pdftitle={Adversarial Fact Verification, Round 2},pdfauthor={Team B, Group 2}}
+\begin{document}
+
+% 1 / 9 s
+\begin{frame}[plain]
+\begin{pane}{\GridLeft}{2.53cm}{\GridWidth}
+{\color{Blue}\fontsize{26}{30}\selectfont\bfseries Adversarial Fact Verification\par}
+\vspace{.24cm}
+{\fontsize{14}{17}\selectfont Round 2\quad Two-Stage Verification with Qwen3.8-27B\par}
+\vspace{.36cm}
+{\color{Line}\hrule height .55pt}
+\vspace{.49cm}
+{\fontsize{13}{16}\selectfont Team B, Group 2\par}
+\vspace{.16cm}
+{\fontsize{11}{14}\selectfont Chen Jialong, Tan Jialin, Dong Jiaqi\par}
+\end{pane}
+\note{We are Team B, Group Two. In round two, we asked when a fact checker should say it needs more evidence.}
+\end{frame}
+
+% 2 / 20 s
+\begin{frame}[t]{Task Definition and Verdict Labels}
+\begin{leftpane}
+\panelhead{Illustrative example}
+A revised notice lists Wednesday as the new concert date. The original date was Monday.
+\fieldgap
+\panelhead{Claim}
+The concert took place on Wednesday.
+\fieldgap
+\panelhead{Verdict}
+\nei\ (NEI)
+\end{leftpane}
+\begin{rightpane}
+\panelhead{Effect of additional evidence}
+{\smallbody
+\begin{tabularx}{\linewidth}{@{\hspace{4pt}}Yl}
+\rowcolor{Blue}\hc{Additional evidence}&\hc{Verdict}\\
+\rowcolor{Pale}The band performed the concert on Wednesday.&\supp\\[.18cm]
+The organizers canceled the concert before it began.&\refu\\[.18cm]
+\rowcolor{Pale}The venue published the new schedule.&\textbf{\textcolor{Blue}{NEI}}\\[.12cm]
+\end{tabularx}}
+\end{rightpane}
+\begin{summaryband}
+\takeaway{A schedule tells us what the organizers planned. The outcome remains open.}
+\end{summaryband}
+\note{A concert moves from Monday to Wednesday. Did it actually take place? A performance report would support the claim. A cancellation would refute it. The schedule alone leaves the outcome open. We call that not enough information, or NEI.}
+\end{frame}
+
+% 3 / 32 s
+\begin{frame}[t]{Benchmark Design Across Two Rounds}
+\begin{widepane}
+{\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\linewidth}{L{3.18cm}L{4.15cm}Y}
+\rowcolor{Blue}\hc{Feature}&\hc{Round 1 (1,785 items)}&\hc{Round 2 (4,407 items)}\\
+\rowcolor{Pale}Task structure&Basic skills (900) and challenge items (885)&2,554 questions on documents and 1,853 on fictional worlds\\
+Median evidence length in characters&69 for basic skills\newline 221 for challenges&901 for documents\newline 2,159 for fictional worlds\\
+\rowcolor{Pale}Reasoning patterns&14 in total, one per group&20 in total, with 6--7 per fictional world\\
+\end{tabularx}}
+\par\vspace{.30cm}
+\textbf{Cross-sentence reasoning}\quad A rule may appear early in a passage, while the facts needed to apply it appear several sentences later.
+\end{widepane}
+\begin{summaryband}
+\takeaway{Each claim requires its own evidence check across the full passage.}
+We compare methods on the same Round 2 items because the task mix changed.
+\end{summaryband}
+\note{The labels stayed the same, but the benchmark changed. Round one separated basic skills from challenges. Each group tested a single reasoning pattern. In round two, a fictional world can test six or seven patterns. Its median passage is nearly ten times as long as a round one challenge. So we need to connect clues across sentences and check which facts actually support each claim.}
+\end{frame}
+
+% 4 / 23 s
+\begin{frame}[t]{Round 2 Baseline Error Analysis}
+\begin{leftpane}
+\panelhead{Evaluation protocol}
+We keep each source document or fictional world in a single split. The model sees only one claim and its evidence.
+\fieldgap
+\panelhead{Baseline}
+Qwen3.8-27B BF16, fixed weights
+\par\vspace{.16cm}
+\textbf{xhigh} reasoning, 3,072 tokens per item\\
+\textbf{79.80\%} accuracy (3,517 correct)
+\end{leftpane}
+\begin{rightpane}
+\panelhead{Breakdown of baseline errors}
+\includegraphics[width=\linewidth]{errors.pdf}
+\par\vspace{.16cm}
+{\smallbody All invalid answers count as errors.}
+\end{rightpane}
+\begin{summaryband}
+\takeaway{Two problems account for 854 of 890 errors (96\%).}
+We targeted invalid answers and checked the evidence for each definite verdict.
+\end{summaryband}
+\note{We kept each source or world in a single split. At the highest reasoning setting, Qwen missed 890 items. It gave no valid label on 434 and took a side on 420 more where the evidence was insufficient. These two problems account for 96 percent of errors.}
+\end{frame}
+
+% 5 / 28 s
+\begin{frame}[t]{BFGV-v3 Verification Pipeline}
+\begin{leftpane}
+\panelhead{Decision process}
+\begin{tikzpicture}[every node/.style={outer sep=0pt}]
+\node[box,text width=6.83cm,inner xsep=0pt] (a) at (3.44,0) {Read the full passage for each claim\\\textbf{First verdict} and a short reason};
+\node[box,text width=2.0cm,inner xsep=0pt,minimum height=1.22cm] (b) at (1.03,-2.35) {Keep NEI};
+\node[box,text width=4.39cm,inner xsep=0pt,minimum height=1.22cm] (c) at (4.67,-2.35) {Review the verdict against\\the original evidence};
+\draw[flow] (a.south -| b.north) -- node[midway,fill=white,font=\small,text=Blue]{NEI} (b.north);
+\draw[flow] (a.south -| c.north) -- node[midway,fill=white,font=\small,text=Blue]{Supports or refutes} (c.north);
+\end{tikzpicture}
+\end{leftpane}
+\begin{rightpane}
+\panelhead{1. Initial inference}
+\textbf{Medium} reasoning, 3,072 tokens\par
+\vspace{.13cm}
+If reasoning reaches the token limit, prompt the model to finish and choose a label.
+\fieldgap
+\panelhead{2. Targeted review}
+\textbf{xhigh} reasoning, 2,560 tokens\par
+\vspace{.13cm}
+If the review runs out of tokens, keep the first verdict.
+\end{rightpane}
+\begin{summaryband}
+\takeaway{The same model links clues across sentences and checks each definite verdict.}
+\end{summaryband}
+\note{Our method uses the same model in two roles. First, it reads the full passage at medium effort. If it exhausts its budget while thinking, we prompt it to choose a label. We keep NEI verdicts. For support or refutation, the model reviews its first answer at the highest setting. An unfinished review leaves that answer unchanged.}
+\end{frame}
+
+% 6 / 27 s
+\begin{frame}[t]{Error Taxonomy and Revision Rules}
+\begin{widepane}
+{\renewcommand{\arraystretch}{1.34}
+\begin{tabularx}{\linewidth}{L{.97cm}L{3.9cm}Y}
+\rowcolor{Blue}\hc{Code}&\hc{Reasoning error}&\hc{Question for the reviewer}\\
+\rowcolor{Pale}F1&Unverified report&Does the passage verify the claim behind the rumor?\\
+F2&Assumed exclusivity&Could both people have won the award?\\
+\rowcolor{Pale}F3&Time limit&Does a record through 2020 settle a claim about 2022?\\
+F4&Plan versus outcome&Did the event actually take place?\\
+\rowcolor{Pale}F5&Unsupported inference&Did the model reverse a rule, generalize from a sample or treat an unknown fact as false?\\
+\end{tabularx}}
+\par\vspace{.34cm}
+\textbf{Direct reversal.} If the evidence clearly proves the opposite, the reviewer can switch between \supp\ and \refu.
+\end{widepane}
+\begin{summaryband}
+\takeaway{Only these five errors allow a change to NOT ENOUGH INFO.}
+\end{summaryband}
+\note{The reviewer checks five types of errors. Did the model treat a rumor as fact, assume only one person could win, or extend a statement beyond its date? Did it confuse a plan with an outcome, reverse a rule, or assume an unknown fact was false? We allow a direct reversal if the evidence proves the opposite.}
+\end{frame}
+
+% 7 / 18 s
+\begin{frame}[t]{Case Study of a Rescheduled Concert}
+\begin{leftpane}
+\panelhead{Evidence}
+A revised notice lists Wednesday as the new concert date. The original date was Monday.
+\fieldgap
+\panelhead{Claim}
+The concert took place on Wednesday.
+\fieldgap
+\panelhead{Hypothetical first verdict}
+\supp\quad The notice lists Wednesday.
+\end{leftpane}
+\begin{rightpane}
+\panelhead{Illustrative review output}
+\begin{beamercolorbox}[sep=.24cm,wd=\linewidth]{code}
+{\ttfamily\small FALLACY: F4\par\vspace{.18cm}
+REASON: The notice gives a new date. It does not say whether the band performed.\par\vspace{.18cm}
+FINAL: NOT ENOUGH INFO\par}
+\end{beamercolorbox}
+\par\vspace{.26cm}
+The review identifies the missing fact and gives a matching verdict.
+\end{rightpane}
+\begin{summaryband}
+\takeaway{The program accepts the correction only when the error code and verdict agree.}
+\end{summaryband}
+\note{In our concert example, suppose the first verdict is support. The reviewer flags F4. The notice gives a new date, but the performance remains unconfirmed. The code matches the proposed NEI label, so the program accepts the change.}
+\end{frame}
+
+% 8 / 25 s
+\begin{frame}[t]{Round 2 Benchmark Results}
+\begin{widepane}
+\panelhead{Round 2 results with fixed model weights}
+{\renewcommand{\arraystretch}{1.38}
+\begin{tabularx}{\linewidth}{Yrrrr}
+\rowcolor{Blue}\hc{Evaluation set}&\hc{Correct}&\hc{Accuracy}&\hc{Macro F1}&\hc{Invalid}\\
+\rowcolor{Pale}Full set, baseline&3,517 / 4,407&79.80\%&0.8353&434\\
+Full set, BFGV-v3&4,129 / 4,407&\textbf{93.69\%}&\textbf{0.9376}&0\\
+\rowcolor{Pale}Held-out groups, BFGV-v3&1,122 / 1,201&\textbf{93.42\%}&\textbf{0.9345}&0\\
+\end{tabularx}}
+\par\vspace{.35cm}
+\textbf{Project targets}\quad At least 90\% accuracy and 0.88 macro F1 on both sets.
+\par\vspace{.25cm}
+The full set includes the 1,201 held-out items. We had evaluated both sets in previous rounds.
+\end{widepane}
+\begin{summaryband}
+\takeaway{BFGV-v3 corrected 681 baseline errors and introduced 69 new ones.}
+That adds up to 612 more correct answers on the same 4,407 items.
+\end{summaryband}
+\note{On the full benchmark, accuracy rose from 79.80 to 93.69 percent, a net gain of 612 correct answers. Both sets passed the accuracy and macro F1 targets. The held-out groups belong to the full set. We had evaluated both before, so these are retest results.}
+\end{frame}
+
+% 9 / 16 s
+\begin{frame}[t]{Recall by Class}
+\begin{widepane}
+\includegraphics[width=\linewidth]{recall.pdf}
+\end{widepane}
+\begin{summaryband}
+\takeaway{NEI recall rose by 30.44 percentage points.}
+The model identified 1,415 of 1,623 NEI items, up from 921 at baseline.
+\end{summaryband}
+\note{Recall improved for all three classes. The largest gain was for insufficient evidence. The baseline recognized 921 of these items. Our method recognized 1,415, a gain of over thirty percentage points.}
+\end{frame}
+
+% 10 / 23 s
+\begin{frame}[t]{Baseline and BFGV-v3 Confusion Matrices}
+\begin{widepane}
+\includegraphics[width=\linewidth]{confusion.pdf}
+\par\vspace{.08cm}
+{\smallbody Rows show true labels and columns show predictions. Each row sums to 100\% before rounding.}
+\end{widepane}
+\begin{summaryband}
+\takeaway{The model incorrectly refuted 118 NEI claims, down from 305.}
+It still gave a definite verdict on 208 NEI items, accounting for 75\% of all remaining errors.
+\end{summaryband}
+\note{Look at the bottom row of each matrix. These are the same questions with insufficient evidence. The share incorrectly labeled as refuted fell from nearly nineteen percent to just over seven percent. Even so, definite verdicts on these questions still account for three quarters of our remaining errors.}
+\end{frame}
+
+% 11 / 30 s
+\begin{frame}[t]{External Evaluation on ANLI and ProofWriter}
+\begin{widepane}
+\includegraphics[width=\linewidth]{transfer.pdf}
+\par\vspace{.12cm}
+{\smallbody Accuracy rose from 84.31\% to 87.48\% (559 to 580 correct). We estimated the intervals by resampling groups within each source 2,000 times.}
+\end{widepane}
+\begin{summaryband}
+\takeaway{Both sources improved on this batch. The 95\% interval for the mean includes zero.}
+The result meets our transfer criteria, but the size of the gain remains uncertain.
+\end{summaryband}
+\note{We froze the method before testing it on 663 fresh items. ANLI tests natural language inference. ProofWriter tests reasoning with facts and rules. Macro F1 improved on both, and we got 21 more answers right. The average gain met our transfer criteria, but the interval crosses zero. Another batch could give a different result.}
+\end{frame}
+
+% 12 / 26 s
+\begin{frame}[t]{Error Analysis on the External Benchmarks}
+\begin{leftpane}
+\panelhead{Full method vs. baseline}
+{\smallbody\renewcommand{\arraystretch}{1.37}
+\begin{tabularx}{\linewidth}{Yrrr}
+\rowcolor{Blue}\hc{Baseline label}&\hc{Fixed}&\hc{Lost}&\hc{Net}\\
+\rowcolor{Pale}Invalid (29)&20&0&\textbf{+20}\\
+Valid (634)&16&15&+1\\
+\rowcolor{Pale}\textbf{All 663}&36&15&\textbf{+21}\\
+\end{tabularx}}
+\fieldgap
+The model recovered 20 of the 29 items where the baseline gave no valid label.
+\end{leftpane}
+\begin{rightpane}
+\panelhead{Final verdict vs. initial verdict}
+{\smallbody\renewcommand{\arraystretch}{1.37}
+\begin{tabularx}{\linewidth}{Yrrr}
+\rowcolor{Blue}\hc{Review}&\hc{Fixed}&\hc{Lost}&\hc{Net}\\
+\rowcolor{Pale}ANLI&1&3&\textcolor{Red}{$-2$}\\
+ProofWriter&3&0&\textcolor{Green}{+3}\\
+\rowcolor{Pale}\textbf{All 663}&4&3&\textbf{+1}\\
+\end{tabularx}}
+\fieldgap
+The reviewer changed 7 of 379 verdicts. It helped on ProofWriter and hurt on ANLI.
+\end{rightpane}
+\begin{summaryband}
+\takeaway{Correct answers out of 663\quad Baseline 559\quad First pass 579\quad After review 580}
+\end{summaryband}
+\note{Twenty of the twenty-one extra correct answers came from items where the baseline produced no valid label. The right table isolates the second stage. Review corrected four answers and introduced three errors, for one extra correct answer overall. It helped on ProofWriter and hurt on ANLI.}
+\end{frame}
+
+% 13 / 23 s
+\begin{frame}[t]{Conclusions and Limitations}
+\begin{widepane}
+\panelhead{Overall performance}
+BFGV-v3 reached 93.69\% accuracy on the project retest and 87.48\% on the external batch.
+\fieldgap
+\panelhead{Review accuracy and cost}
+Review added one correct answer on the external batch. The full method used 797 tokens per item on average, compared with 588 for the baseline.
+\fieldgap
+\panelhead{Future work}
+On fresh questions, compare the original prompt at medium effort, the revised first pass and the full method under matched budgets.
+\end{widepane}
+\begin{summaryband}
+\takeaway{On external data, 20 of 21 net gains came from previously invalid answers.}
+\end{summaryband}
+\note{Our strongest result is more reliable answers. The full method also used about thirty-five percent more tokens externally. The next experiment should compare a medium-effort baseline, our first pass and the full method on fresh questions, with matched budgets. That would tell us when review earns its cost. Thank you.}
+\end{frame}
+\end{document}

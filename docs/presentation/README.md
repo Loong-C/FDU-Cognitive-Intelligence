@@ -1,5 +1,13 @@
 # 第 2 组最终汇报
 
+## 第二轮答辩
+
+[英文幻灯片（13 页）](round2/Round_2_Defense.pdf) · [五分钟中英文讲稿与问答](round2/talk.md) · [Beamer 源码](round2/Round_2_Defense.tex) · [编译说明](round2/README.md)
+
+第 3 页比较[两轮题目结构](../data.md)，第 4–7 页说明基线错误与两阶段核查方法，第 8–12 页给出项目复测、混淆矩阵及外部验证。数据来源与适用范围见[研究报告](../../results/research/FINAL_RESEARCH_REPORT.md)。
+
+## 第一轮汇报
+
 [英文汇报 PDF（17 页）](Adversarial_Fact_Verification_Revised.pdf) · [五分钟逐页提纲](PPT逐页排版提纲.md) · [Beamer 源码](beamer/adversarial_fact_verification_revised.tex) · [编译方法](beamer/README.md)
 
 成员为 Chen Jialong、Tan Jialin 和 Dong Jiaqi。
