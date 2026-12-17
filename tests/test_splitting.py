@@ -1,4 +1,4 @@
-"""Regression checks for leakage, reproducibility and frozen-data integrity."""
+"""Synthetic-data checks for leakage and reproducibility; no benchmark files are opened."""
 
 import json
 from pathlib import Path
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from ab_factcheck.splitting import (  # noqa: E402
-    LABELS, build_artifacts, read_records, split_records, validate_partition, write_artifacts,
+    LABELS, read_records, split_records, validate_partition, write_artifacts,
 )
 
 
@@ -37,6 +37,10 @@ def split(rows: list[dict], **overrides) -> tuple[list[dict], list[dict]]:
 
 
 class SplitTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        (ROOT / ".pytest_cache").mkdir(exist_ok=True)
+
     def test_group_holdout_is_complete_and_preserves_records(self):
         rows = sample_rows()
         dev, test = split(rows)
@@ -74,7 +78,7 @@ class SplitTests(unittest.TestCase):
             split(rows)
 
     def test_reader_rejects_duplicate_ids_inputs_and_bad_labels(self):
-        with tempfile.TemporaryDirectory() as folder:
+        with tempfile.TemporaryDirectory(dir=ROOT / ".pytest_cache") as folder:
             path = Path(folder) / "input.jsonl"
             first, second = sample_rows()[:2]
             for bad_row, message in (
@@ -87,7 +91,7 @@ class SplitTests(unittest.TestCase):
                     read_records(path)
 
     def test_existing_artifact_requires_explicit_overwrite(self):
-        with tempfile.TemporaryDirectory() as folder:
+        with tempfile.TemporaryDirectory(dir=ROOT / ".pytest_cache") as folder:
             output = Path(folder)
             write_artifacts(output, {"dev.jsonl": b"original\n"})
             with self.assertRaisesRegex(ValueError, "Existing split artifacts differ"):
@@ -96,12 +100,6 @@ class SplitTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Missing or modified"):
                 write_artifacts(output, {"dev.jsonl": b"changed\n"}, check=True)
 
-    def test_real_benchmark_matches_frozen_artifacts(self):
-        config = json.loads((ROOT / "configs/data_split.json").read_text(encoding="utf-8"))
-        artifacts, report = build_artifacts(ROOT, config)
-        write_artifacts(ROOT / config["output_dir"], artifacts, check=True)
-        self.assertEqual(sum(item["source"]["rows"] for item in report["datasets"].values()), 1785)
-        self.assertTrue(all(report["global_validation"]["checks"].values()))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,57 @@
+{
+  "pass": true,
+  "checks": {
+    "input_fields": true,
+    "gold_fields": true,
+    "aligned_unique_ids": true,
+    "balanced_labels": true,
+    "distinct_long_premises": true,
+    "length_floor": true,
+    "all_rows_match_author_source": true,
+    "complete_mirror_matches_author": true,
+    "manifest_hashes_match": true,
+    "no_shared_short_premises": true
+  },
+  "rows": 48,
+  "label_counts": {
+    "SUPPORTS": 16,
+    "REFUTES": 16,
+    "NOT ENOUGH INFO": 16
+  },
+  "long_rows_matched_to_author": 48,
+  "matching_mirror_and_author_rows": 799,
+  "author_source": {
+    "url": "https://raw.githubusercontent.com/csitfun/ConTRoL-dataset/41e39b79dc1be78dc6cfb248e20566fa044b6a38/data/dev.jsonl",
+    "revision": "41e39b79dc1be78dc6cfb248e20566fa044b6a38",
+    "sha256": "7e88db63c197999916550f2aac2cae4bcffed1e8b58d2238bc7a535382884388"
+  },
+  "mirror_source": {
+    "url": "https://huggingface.co/datasets/tasksource/ConTRoL-nli/resolve/2c5a0f3d8cefe4130aa8d341297181c0c12e5d0f/dev.jsonl",
+    "revision": "2c5a0f3d8cefe4130aa8d341297181c0c12e5d0f",
+    "sha256": "f71cfa597bf51b00116d572c45bc401926d4d0b60a8c25a30bedfcdc4e7d1288"
+  },
+  "normalization": "Unicode NFKC, casefold, split on whitespace and rejoin with a single space",
+  "overlap_scope": "Exact normalized premise matches, excluding semantic and near duplicates",
+  "unique_long_premises": 48,
+  "long_panel_sha256": {
+    "input.jsonl": "5d89ee6c757ecff33e0f36fb987ce4e987888edae5f75662ca4689e780298a62",
+    "gold.jsonl": "9c81a1b27e513d7b0cd1b2591e6f75f63f1883e62f352b9d407ae6cdad4354c3",
+    "provenance.jsonl": "1d04bd7461b76991d7f9ad2804136cfd1a8b9e4419e1dd8ca2a6898cc3379c8c"
+  },
+  "short_panels": {
+    "dev": {
+      "path": "outputs/general_nli/public_panel/dev_input.jsonl",
+      "sha256": "7cd3e13ab55accdd5ea67b0c842b40ee7f977d8548210191b550950dbd765094",
+      "rows": 144,
+      "unique_normalized_premises": 144,
+      "overlapping_long_premises": 0
+    },
+    "qual": {
+      "path": "outputs/general_nli/public_panel/qual_input.jsonl",
+      "sha256": "c7bbc25e03baf3463caf3c251e2bd16e48388e88395bd4e38ef200ce711badc9",
+      "rows": 144,
+      "unique_normalized_premises": 144,
+      "overlapping_long_premises": 0
+    }
+  }
+}

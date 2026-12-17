@@ -1,0 +1,367 @@
+{
+  "date": "2026-11-17",
+  "branch": "codex/repository-cleanup",
+  "committed_or_pushed": false,
+  "passed": true,
+  "scope": "Final outcomes and reusable NLI, splitting and metrics; historical execution code retained in Git branches.",
+  "code_files": {
+    "python_source": {
+      "before": 64,
+      "after": 8
+    },
+    "scripts": {
+      "before": 36,
+      "after": 1
+    },
+    "test_files": {
+      "before": 20,
+      "after": 5
+    }
+  },
+  "disk_usage": {
+    "measurement": "Logical file bytes in outputs/worktrees/experiments/docs/results; excludes this report, temporary verification files, .git, .venv, data and source. Before values recorded before cleanup.",
+    "before": {
+      "outputs": {
+        "files": 11038,
+        "bytes": 26872752666
+      },
+      "worktrees": {
+        "files": 75730,
+        "bytes": 551249010
+      },
+      "experiments": {
+        "files": 557,
+        "bytes": 16892351
+      },
+      "docs": {
+        "files": 24,
+        "bytes": 1734100
+      }
+    },
+    "after": {
+      "outputs": {
+        "files": 2488,
+        "bytes": 212406134
+      },
+      "worktrees": {
+        "files": 0,
+        "bytes": 0
+      },
+      "experiments": {
+        "files": 0,
+        "bytes": 0
+      },
+      "docs": {
+        "files": 23,
+        "bytes": 1732180
+      },
+      "results": {
+        "files": 155,
+        "bytes": 18213319
+      }
+    },
+    "reclaimed_bytes": 27210276494,
+    "reclaimed_gib": 25.342
+  },
+  "removed": [
+    "Old V1-V15 experiment directories and superseded scripts/configurations/prompts/tests",
+    "4B/14B local model weights, download chunks and llama runtime",
+    "Duplicate audit snapshots, old outputs and backup bundles",
+    "Three auxiliary worktrees after verified preservation",
+    "Temporary migration scripts and generated test/build caches"
+  ],
+  "preservation": {
+    "verified_source_manifest_entries": 3701,
+    "protected_files_verified_unchanged_before_removal": 13,
+    "data_git_diff_clean": true,
+    "local_credentials": "Original .env.local and .env.ssh.local retained without printing their contents; the discarded PJ .env was a literal test fixture.",
+    "lora_adapters": {
+      "count": 3,
+      "total_weight_bytes": 185743896,
+      "directory": "outputs/models/finetune27b"
+    },
+    "retained_git_refs": [
+      "refs/archive/pre-cleanup/0c68cd6a1344ec279a752774501e9b30a72c2f04 0c68cd6a1344ec279a752774501e9b30a72c2f04",
+      "refs/archive/pre-cleanup/8c411c886bf8e1bde8d5e6985053924b91d9fc17 8c411c886bf8e1bde8d5e6985053924b91d9fc17",
+      "refs/archive/pre-cleanup/91223879eb1e60e53718d3a6c3e090877556537b 91223879eb1e60e53718d3a6c3e090877556537b",
+      "refs/archive/pre-cleanup/d0629105ce2480596ae77a3e937ce18a5bed2f20 d0629105ce2480596ae77a3e937ce18a5bed2f20",
+      "refs/archive/pre-cleanup/f0092a28df150e14866d7120e9fcb7aecd0dd9f9 f0092a28df150e14866d7120e9fcb7aecd0dd9f9",
+      "refs/archive/pre-cleanup/f9e3eb18c6362c616cb74cd6d3848ef4e26f79f4 f9e3eb18c6362c616cb74cd6d3848ef4e26f79f4",
+      "refs/heads/codex/finetune-27b-baseline 4accbf6b03ab28a3584e60f2dae8c69cd2e98782",
+      "refs/heads/codex/fusion-v18 014a9838be6e20aa3eee6948ec637bf5f037d979",
+      "refs/heads/codex/import-pj-materials-20261029 8d8c4fb45dcade3443caffa29c28a66e4cf982cb",
+      "refs/heads/codex/nli ea2e37c7cd3cd827cd7b3b0051ba2dbd1eb53ed5",
+      "refs/heads/codex/repository-cleanup ea2e37c7cd3cd827cd7b3b0051ba2dbd1eb53ed5"
+    ],
+    "frozen_bytes": "Original evidence files unchanged; historical paths resolve through source manifests and current route README navigation."
+  },
+  "validation": {
+    "pytest": {
+      "passed": 56,
+      "failed": 0
+    },
+    "installed_cli_dry_run": true,
+    "installed_cli_help_after_cache_cleanup": true,
+    "pip_check": true,
+    "git_diff_check": true,
+    "figure_source_hashes_and_prediction_counts": true,
+    "model_or_remote_server_calls": 0,
+    "raw_or_sealed_test_semantic_reads": 0,
+    "main_results": {
+      "passed": true,
+      "source_commit": "ea2e37c7cd3cd827cd7b3b0051ba2dbd1eb53ed5",
+      "nli": {
+        "v11": {
+          "basic": {
+            "rows": 120,
+            "baseline_correct": 113,
+            "nli_correct": 119
+          },
+          "challenge": {
+            "rows": 83,
+            "baseline_correct": 56,
+            "nli_correct": 66
+          }
+        },
+        "v12": {
+          "basic": {
+            "rows": 180,
+            "baseline_correct": 164,
+            "nli_correct": 174
+          },
+          "challenge": {
+            "rows": 126,
+            "baseline_correct": 85,
+            "nli_correct": 92
+          }
+        },
+        "v13": {
+          "basic": {
+            "rows": 120,
+            "baseline_correct": 109,
+            "nli_correct": 116
+          },
+          "challenge": {
+            "rows": 236,
+            "baseline_correct": 134,
+            "nli_correct": 161
+          }
+        }
+      },
+      "controlled": {
+        "basic": {
+          "rows": 168,
+          "nli_correct": 168,
+          "pj_v3_correct": 168
+        },
+        "challenge": {
+          "rows": 168,
+          "nli_correct": 148,
+          "pj_v3_correct": 156
+        },
+        "scoring_cells": 672,
+        "reused_parent": 282,
+        "new_amended": 390,
+        "unscored_parent_preserved": 54,
+        "scoring_sources_complete": true,
+        "frozen_inputs_verified": 12
+      },
+      "receipts": {
+        "nli_formal": 1730,
+        "controlled_formal": 726,
+        "ambiguous_inflight": 4,
+        "setup_preflight": 2,
+        "file_sha256_verified": 2462,
+        "canonical_record_signatures_verified": 2458,
+        "canonical_freeze_signatures_verified": 2458,
+        "canonical_signature_algorithm": "SHA256(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(comma, colon)).encode(UTF-8))",
+        "inflight_note": "Four incomplete requests have no record signature; their preserved byte hashes were verified."
+      },
+      "checks": {
+        "metrics_and_confusion_matrices_match_csv": true,
+        "class_metrics_and_macro_f1_match_csv": true,
+        "audit_metric_and_prediction_hashes_match": true,
+        "freeze_signatures_match_canonical_json": true,
+        "model_calls": 0,
+        "benchmark_raw_or_test_content_read": false,
+        "legacy_execution_code_used": false
+      }
+    },
+    "auxiliary_results": {
+      "passed": true,
+      "scope": "Independent checks of preserved final artifacts only; no removed source worktree, original benchmark/test, or remote service accessed.",
+      "manifest": {
+        "path": "results/worktree_sources.json",
+        "entries": 1187,
+        "all_preserved_sha256_match": true
+      },
+      "archives": {
+        "total_members": 15527,
+        "packages": [
+          {
+            "route": "comparison",
+            "path": "outputs/evidence/comparison/received.tar.gz",
+            "members": 1599,
+            "sha256": "76d5946c05926227b473efaea2d6c998805640dd458e228764fd81bc07f97414",
+            "member_hashes_match": true
+          },
+          {
+            "route": "fusion",
+            "path": "outputs/evidence/fusion/received.tar.gz",
+            "members": 12859,
+            "sha256": "779fc722452356da66ffc4fd11ac7caae8b2e5476df24419c279ac01143651b2",
+            "member_hashes_match": true
+          },
+          {
+            "route": "finetune",
+            "path": "outputs/evidence/finetune/final-receipts.zip",
+            "members": 1054,
+            "sha256": "dcfd1d8ac3d638346f305c8d83568c8bbdae0360ac62dd2263402965358c49a8",
+            "member_hashes_match": true,
+            "crc_passed": true
+          },
+          {
+            "route": "pj",
+            "path": "outputs/evidence/pj/final-receipts.zip",
+            "members": 15,
+            "sha256": "af53d00e977a518534c483979a0816058ba6f35eaabbfe89b86cd66874abfe3b",
+            "member_hashes_match": true,
+            "crc_passed": true
+          }
+        ]
+      },
+      "models": [
+        {
+          "seed": 42,
+          "checkpoint": "checkpoint-e03-c00728",
+          "bytes": 61914632,
+          "adapter_sha256": "ebf1907407861b40250c772afcdb4087ae322c893451421e8f376fea0824527c",
+          "receipt_and_selection_match": true
+        },
+        {
+          "seed": 43,
+          "checkpoint": "checkpoint-e03-c00728",
+          "bytes": 61914632,
+          "adapter_sha256": "320fd94bdecdae9f846602235fcbe45ccf2fe39e26c62563c8b9e9a06126500f",
+          "receipt_and_selection_match": true
+        },
+        {
+          "seed": 44,
+          "checkpoint": "checkpoint-e02-c00728",
+          "bytes": 61914632,
+          "adapter_sha256": "c1ce4569be55ff6f1ad64803c631637b95f235e35c2f1816b95b900735ffc209",
+          "receipt_and_selection_match": true
+        }
+      ],
+      "predictions": [
+        {
+          "route": "finetune",
+          "csv_rows": 1044,
+          "unique_items": 261,
+          "methods": 4,
+          "dataset_items": {
+            "basic": 120,
+            "challenge": 141
+          },
+          "verified_metric_cells": 8,
+          "counts_and_accuracy_match": true
+        },
+        {
+          "route": "comparison",
+          "part": "evaluation",
+          "csv_rows": 261,
+          "unique_items": 261,
+          "methods": 6,
+          "dataset_items": {
+            "basic": 120,
+            "challenge": 141
+          },
+          "verified_metric_cells": 12,
+          "counts_and_accuracy_match": true
+        },
+        {
+          "route": "fusion",
+          "part": "validation",
+          "csv_rows": 259,
+          "unique_items": 259,
+          "methods": 35,
+          "dataset_items": {
+            "basic": 120,
+            "challenge": 139
+          },
+          "verified_metric_cells": 70,
+          "counts_and_accuracy_match": true
+        },
+        {
+          "route": "fusion",
+          "part": "evaluation",
+          "csv_rows": 261,
+          "unique_items": 261,
+          "methods": 13,
+          "dataset_items": {
+            "basic": 120,
+            "challenge": 141
+          },
+          "verified_metric_cells": 26,
+          "counts_and_accuracy_match": true
+        },
+        {
+          "route": "pj",
+          "csv_rows": 1785,
+          "unique_items": 1785,
+          "methods": 5,
+          "dataset_items": {
+            "basic": 900,
+            "challenge": 885
+          },
+          "verified_metric_cells": 7,
+          "counts_and_accuracy_match": true,
+          "final_correct_counts": {
+            "baseline/challenge": {
+              "n": 885,
+              "correct": 605
+            },
+            "baseline/basic": {
+              "n": 900,
+              "correct": 893
+            },
+            "general/challenge": {
+              "n": 885,
+              "correct": 653
+            },
+            "general/basic": {
+              "n": 900,
+              "correct": 886
+            },
+            "v3/challenge": {
+              "n": 885,
+              "correct": 756
+            },
+            "v3r1/challenge": {
+              "n": 885,
+              "correct": 753
+            },
+            "v3r2/challenge": {
+              "n": 885,
+              "correct": 757
+            }
+          }
+        }
+      ],
+      "quick24": {
+        "frozen_hashes_and_result_schedule_match": true,
+        "fixed_epoch": 3,
+        "validation_configurations": 35,
+        "evaluation_configurations": 13,
+        "holm_family_size": 23
+      },
+      "limitations": "Checks confirm byte preservation, archive completeness, selected adapter identity and published counts/accuracy/invalid counts. They do not rerun inference, training or statistical hypothesis tests."
+    },
+    "current_document_links": {
+      "checked": 107,
+      "broken": 0
+    }
+  },
+  "local_only_evidence": "outputs/evidence and outputs/models are Git-ignored. source_git_tracked=false entries cannot be restored from Git.",
+  "environment": "Existing .venv retained; installed setuptools 75.1.0 and wheel 0.44.0 to refresh the editable package and remove the obsolete CLI entry point."
+}

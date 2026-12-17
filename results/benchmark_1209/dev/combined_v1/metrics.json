@@ -1,0 +1,1595 @@
+{
+  "batch": {
+    "r2a": {
+      "accuracy": 0.975,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.972972972972973,
+          "precision": 0.9700598802395209,
+          "predicted_count": 167,
+          "recall": 0.9759036144578314,
+          "support": 166
+        },
+        "REFUTES": {
+          "f1": 0.9738219895287958,
+          "precision": 0.9893617021276596,
+          "predicted_count": 94,
+          "recall": 0.9587628865979382,
+          "support": 97
+        },
+        "SUPPORTS": {
+          "f1": 0.9795918367346939,
+          "precision": 0.9696969696969697,
+          "predicted_count": 99,
+          "recall": 0.9896907216494846,
+          "support": 97
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 162,
+          "REFUTES": 1,
+          "SUPPORTS": 3
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 4,
+          "REFUTES": 93,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 0,
+          "SUPPORTS": 96
+        }
+      },
+      "correct": 351,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9754622664121543,
+      "mean_completion_tokens": null,
+      "n": 360,
+      "nei_to_refutes": 1,
+      "nei_to_refutes_rate": 0.006024096385542169,
+      "valid": 360,
+      "valid_only_accuracy": 0.975
+    },
+    "r2b": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 71,
+          "recall": 1.0,
+          "support": 71
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 103,
+          "recall": 1.0,
+          "support": 103
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 105,
+          "recall": 1.0,
+          "support": 105
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 71,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 103,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 105
+        }
+      },
+      "correct": 279,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 279,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 279,
+      "valid_only_accuracy": 1.0
+    }
+  },
+  "identity": {
+    "methods": [
+      "worlds",
+      "sources",
+      "references",
+      "lexical"
+    ],
+    "name": "combined_v1",
+    "partition": "dev",
+    "sha256": {
+      "results/benchmark_1209/split.json": "17f53a725555a4d8f9eb263e84887bbb6bfabd44f4160682dedb65f780ad39c3",
+      "scripts/round2/evaluate.py": "a90f384432e66a0d008841cbb9dc110a125efdca531b8c8928986509ce53ce41",
+      "scripts/round2/references.py": "d5e5b09e118d86bce63045885e31c4eb3ab228c0aaf203d5343d32e0fc3ffb3d",
+      "scripts/round2/sources.py": "0e9390a957c8819c783cdf8fec8751ee8cd8c87dc550e9c67a231834c05012a5",
+      "scripts/round2/split.py": "7cdbde23a4fdce8d56664b0c7d270554daef516891b55f217a15da3dc442a3e2",
+      "scripts/round2/worlds.py": "1aa94fb7d6b9257ce403c081f441b1015f1bbbfb8794f42fd20832ebff48f1db",
+      "src/ab_factcheck/common.py": "3603bc7ea7e55d542c7fb4c61e7354a46d589e2a08ae8082144e3b4a405f458b",
+      "src/ab_factcheck/metrics.py": "66a4d939d3192663c2dc897ee85851f412d8363e9b568e452f08b1e2d80c7e5f"
+    }
+  },
+  "mechanism": {
+    "AMBIGREF": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 8,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 6,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 6
+        }
+      },
+      "correct": 20,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 20,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 20,
+      "valid_only_accuracy": 1.0
+    },
+    "BIND": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 1,
+          "recall": 1.0,
+          "support": 1
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 11,
+          "recall": 1.0,
+          "support": 11
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 8,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 11
+        }
+      },
+      "correct": 20,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 20,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 20,
+      "valid_only_accuracy": 1.0
+    },
+    "CONJUNCTION": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 11,
+          "recall": 1.0,
+          "support": 11
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 15,
+          "recall": 1.0,
+          "support": 15
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 17,
+          "recall": 1.0,
+          "support": 17
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 11,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 15,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 17
+        }
+      },
+      "correct": 43,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 43,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 43,
+      "valid_only_accuracy": 1.0
+    },
+    "DENIAL": {
+      "accuracy": 0.975,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.975609756097561,
+          "precision": 0.9523809523809523,
+          "predicted_count": 42,
+          "recall": 1.0,
+          "support": 40
+        },
+        "REFUTES": {
+          "f1": 0.9743589743589743,
+          "precision": 1.0,
+          "predicted_count": 19,
+          "recall": 0.95,
+          "support": 20
+        },
+        "SUPPORTS": {
+          "f1": 0.9743589743589743,
+          "precision": 1.0,
+          "predicted_count": 19,
+          "recall": 0.95,
+          "support": 20
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 40,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 19,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 0,
+          "SUPPORTS": 19
+        }
+      },
+      "correct": 78,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9747759016051699,
+      "mean_completion_tokens": null,
+      "n": 80,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 80,
+      "valid_only_accuracy": 0.975
+    },
+    "FAMILY": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 10,
+          "recall": 1.0,
+          "support": 10
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 7,
+          "recall": 1.0,
+          "support": 7
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 27,
+          "recall": 1.0,
+          "support": 27
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 10,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 7,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 27
+        }
+      },
+      "correct": 44,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 44,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 44,
+      "valid_only_accuracy": 1.0
+    },
+    "HISTORY": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 7,
+          "recall": 1.0,
+          "support": 7
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 5,
+          "recall": 1.0,
+          "support": 5
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 7,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 5,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 20,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 20,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 20,
+      "valid_only_accuracy": 1.0
+    },
+    "LOOKALIKE": {
+      "accuracy": 0.7916666666666666,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.7619047619047619,
+          "precision": 0.8888888888888888,
+          "predicted_count": 9,
+          "recall": 0.6666666666666666,
+          "support": 12
+        },
+        "REFUTES": {
+          "f1": 0.8333333333333334,
+          "precision": 0.8333333333333334,
+          "predicted_count": 6,
+          "recall": 0.8333333333333334,
+          "support": 6
+        },
+        "SUPPORTS": {
+          "f1": 0.8,
+          "precision": 0.6666666666666666,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 6
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 8,
+          "REFUTES": 1,
+          "SUPPORTS": 3
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 5,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 6
+        }
+      },
+      "correct": 19,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.7984126984126985,
+      "mean_completion_tokens": null,
+      "n": 24,
+      "nei_to_refutes": 1,
+      "nei_to_refutes_rate": 0.08333333333333333,
+      "valid": 24,
+      "valid_only_accuracy": 0.7916666666666666
+    },
+    "MULTIHOP": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 8,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 8,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 24,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 24,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 24,
+      "valid_only_accuracy": 1.0
+    },
+    "NEGATION": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 5,
+          "recall": 1.0,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 6,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 6,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 5
+        }
+      },
+      "correct": 17,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 17,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 17,
+      "valid_only_accuracy": 1.0
+    },
+    "PLAN": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 12,
+          "recall": 1.0,
+          "support": 12
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 28,
+          "recall": 1.0,
+          "support": 28
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 12,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 28,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 48,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 48,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 48,
+      "valid_only_accuracy": 1.0
+    },
+    "PRESUP": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 16,
+          "recall": 1.0,
+          "support": 16
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 16,
+          "recall": 1.0,
+          "support": 16
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 16,
+          "recall": 1.0,
+          "support": 16
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 16,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 16,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 16
+        }
+      },
+      "correct": 48,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 48,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 48,
+      "valid_only_accuracy": 1.0
+    },
+    "RULE": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 9
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 7,
+          "recall": 1.0,
+          "support": 7
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 8,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 9,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 7
+        }
+      },
+      "correct": 24,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 24,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 24,
+      "valid_only_accuracy": 1.0
+    },
+    "SAMPLE": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 7,
+          "recall": 1.0,
+          "support": 7
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 9
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 4,
+          "recall": 1.0,
+          "support": 4
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 7,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 9,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 4
+        }
+      },
+      "correct": 20,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 20,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 20,
+      "valid_only_accuracy": 1.0
+    },
+    "SET": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 5,
+          "recall": 1.0,
+          "support": 5
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 7,
+          "recall": 1.0,
+          "support": 7
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 10,
+          "recall": 1.0,
+          "support": 10
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 5,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 7,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 10
+        }
+      },
+      "correct": 22,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 22,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 22,
+      "valid_only_accuracy": 1.0
+    },
+    "SETCLOSE": {
+      "accuracy": 0.9166666666666666,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.8888888888888888,
+          "precision": 0.8,
+          "predicted_count": 5,
+          "recall": 1.0,
+          "support": 4
+        },
+        "REFUTES": {
+          "f1": 0.8571428571428571,
+          "precision": 1.0,
+          "predicted_count": 3,
+          "recall": 0.75,
+          "support": 4
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 4,
+          "recall": 1.0,
+          "support": 4
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 4,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 3,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 4
+        }
+      },
+      "correct": 11,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9153439153439153,
+      "mean_completion_tokens": null,
+      "n": 12,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 12,
+      "valid_only_accuracy": 0.9166666666666666
+    },
+    "SOURCE": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 9
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 6,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 9,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 23,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 23,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 23,
+      "valid_only_accuracy": 1.0
+    },
+    "TEMPSCOPE": {
+      "accuracy": 0.9821428571428571,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.9846153846153847,
+          "precision": 0.9696969696969697,
+          "predicted_count": 33,
+          "recall": 1.0,
+          "support": 32
+        },
+        "REFUTES": {
+          "f1": 0.9565217391304348,
+          "precision": 1.0,
+          "predicted_count": 11,
+          "recall": 0.9166666666666666,
+          "support": 12
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 12,
+          "recall": 1.0,
+          "support": 12
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 32,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 11,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 12
+        }
+      },
+      "correct": 55,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9803790412486065,
+      "mean_completion_tokens": null,
+      "n": 56,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 56,
+      "valid_only_accuracy": 0.9821428571428571
+    },
+    "TENURE": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 6,
+          "recall": 1.0,
+          "support": 6
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 6,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 8,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 22,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 22,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 22,
+      "valid_only_accuracy": 1.0
+    },
+    "UNIQUE": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 30,
+          "recall": 1.0,
+          "support": 30
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 9
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 9,
+          "recall": 1.0,
+          "support": 9
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 30,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 9,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 9
+        }
+      },
+      "correct": 48,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 48,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 48,
+      "valid_only_accuracy": 1.0
+    },
+    "UNIVERSAL": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 8,
+          "recall": 1.0,
+          "support": 8
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 8,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 8,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 8
+        }
+      },
+      "correct": 24,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 24,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 24,
+      "valid_only_accuracy": 1.0
+    }
+  },
+  "overall": {
+    "accuracy": 0.9859154929577465,
+    "classes": {
+      "NOT ENOUGH INFO": {
+        "f1": 0.9810526315789474,
+        "precision": 0.9789915966386554,
+        "predicted_count": 238,
+        "recall": 0.9831223628691983,
+        "support": 237
+      },
+      "REFUTES": {
+        "f1": 0.9874055415617129,
+        "precision": 0.9949238578680203,
+        "predicted_count": 197,
+        "recall": 0.98,
+        "support": 200
+      },
+      "SUPPORTS": {
+        "f1": 0.9901477832512315,
+        "precision": 0.9852941176470589,
+        "predicted_count": 204,
+        "recall": 0.995049504950495,
+        "support": 202
+      }
+    },
+    "confusion_matrix": {
+      "NOT ENOUGH INFO": {
+        "INVALID": 0,
+        "NOT ENOUGH INFO": 233,
+        "REFUTES": 1,
+        "SUPPORTS": 3
+      },
+      "REFUTES": {
+        "INVALID": 0,
+        "NOT ENOUGH INFO": 4,
+        "REFUTES": 196,
+        "SUPPORTS": 0
+      },
+      "SUPPORTS": {
+        "INVALID": 0,
+        "NOT ENOUGH INFO": 1,
+        "REFUTES": 0,
+        "SUPPORTS": 201
+      }
+    },
+    "correct": 630,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "latency_mean_seconds": null,
+    "latency_median_seconds": null,
+    "macro_f1": 0.986201985463964,
+    "mean_completion_tokens": null,
+    "n": 639,
+    "nei_to_refutes": 1,
+    "nei_to_refutes_rate": 0.004219409282700422,
+    "valid": 639,
+    "valid_only_accuracy": 0.9859154929577465
+  },
+  "passed": true,
+  "routes": {
+    "lexical": {
+      "accuracy": 0.6363636363636364,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.5,
+          "precision": 0.5,
+          "predicted_count": 4,
+          "recall": 0.5,
+          "support": 4
+        },
+        "REFUTES": {
+          "f1": 0.6666666666666666,
+          "precision": 1.0,
+          "predicted_count": 2,
+          "recall": 0.5,
+          "support": 4
+        },
+        "SUPPORTS": {
+          "f1": 0.75,
+          "precision": 0.6,
+          "predicted_count": 5,
+          "recall": 1.0,
+          "support": 3
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 2,
+          "REFUTES": 0,
+          "SUPPORTS": 2
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 2,
+          "REFUTES": 2,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 3
+        }
+      },
+      "correct": 7,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.6388888888888888,
+      "mean_completion_tokens": null,
+      "n": 11,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 11,
+      "valid_only_accuracy": 0.6363636363636364
+    },
+    "references": {
+      "accuracy": 0.978494623655914,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.9795918367346939,
+          "precision": 1.0,
+          "predicted_count": 48,
+          "recall": 0.96,
+          "support": 50
+        },
+        "REFUTES": {
+          "f1": 0.9767441860465116,
+          "precision": 0.9545454545454546,
+          "predicted_count": 22,
+          "recall": 1.0,
+          "support": 21
+        },
+        "SUPPORTS": {
+          "f1": 0.9777777777777777,
+          "precision": 0.9565217391304348,
+          "predicted_count": 23,
+          "recall": 1.0,
+          "support": 22
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 48,
+          "REFUTES": 1,
+          "SUPPORTS": 1
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 21,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 22
+        }
+      },
+      "correct": 91,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9780379335196611,
+      "mean_completion_tokens": null,
+      "n": 93,
+      "nei_to_refutes": 1,
+      "nei_to_refutes_rate": 0.02,
+      "valid": 93,
+      "valid_only_accuracy": 0.978494623655914
+    },
+    "sources": {
+      "accuracy": 0.98828125,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 0.986784140969163,
+          "precision": 0.9739130434782609,
+          "predicted_count": 115,
+          "recall": 1.0,
+          "support": 112
+        },
+        "REFUTES": {
+          "f1": 0.9859154929577465,
+          "precision": 1.0,
+          "predicted_count": 70,
+          "recall": 0.9722222222222222,
+          "support": 72
+        },
+        "SUPPORTS": {
+          "f1": 0.993006993006993,
+          "precision": 1.0,
+          "predicted_count": 71,
+          "recall": 0.9861111111111112,
+          "support": 72
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 112,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 2,
+          "REFUTES": 70,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 1,
+          "REFUTES": 0,
+          "SUPPORTS": 71
+        }
+      },
+      "correct": 253,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 0.9885688756446341,
+      "mean_completion_tokens": null,
+      "n": 256,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 256,
+      "valid_only_accuracy": 0.98828125
+    },
+    "worlds": {
+      "accuracy": 1.0,
+      "classes": {
+        "NOT ENOUGH INFO": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 71,
+          "recall": 1.0,
+          "support": 71
+        },
+        "REFUTES": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 103,
+          "recall": 1.0,
+          "support": 103
+        },
+        "SUPPORTS": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "predicted_count": 105,
+          "recall": 1.0,
+          "support": 105
+        }
+      },
+      "confusion_matrix": {
+        "NOT ENOUGH INFO": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 71,
+          "REFUTES": 0,
+          "SUPPORTS": 0
+        },
+        "REFUTES": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 103,
+          "SUPPORTS": 0
+        },
+        "SUPPORTS": {
+          "INVALID": 0,
+          "NOT ENOUGH INFO": 0,
+          "REFUTES": 0,
+          "SUPPORTS": 105
+        }
+      },
+      "correct": 279,
+      "invalid": 0,
+      "invalid_rate": 0.0,
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "macro_f1": 1.0,
+      "mean_completion_tokens": null,
+      "n": 279,
+      "nei_to_refutes": 0,
+      "nei_to_refutes_rate": 0.0,
+      "valid": 279,
+      "valid_only_accuracy": 1.0
+    }
+  }
+}

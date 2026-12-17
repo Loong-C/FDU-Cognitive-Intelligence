@@ -1,0 +1,1 @@
+{"gold": "099a18cb1af0deb93aa3f68a3c773fb2669736af7a728f017d707da432e2abce", "input": "b5b8d272d21f66df0ea15f29888e04f3d706760e6d57b74134a87cb5c23e53ab", "labels": {"NOT ENOUGH INFO": 162, "REFUTES": 89, "SUPPORTS": 89}, "n": 340, "source_file": "OWA/test.parquet(strictly_disjoint_worlds)", "sources": {"proofwriter": 340}, "worlds": 40, "zero_overlap_verified": true}

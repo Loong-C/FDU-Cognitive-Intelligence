@@ -1,1 +1,1 @@
-"""Evidence-based three-label fact-checking experiments for group B."""
+"""Evidence-based NLI inference and benchmark utilities."""

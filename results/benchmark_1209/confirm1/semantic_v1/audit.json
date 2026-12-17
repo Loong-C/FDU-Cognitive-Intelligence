@@ -1,0 +1,33 @@
+{
+  "accuracy": 0.9677966101694915,
+  "accuracy_ci95": [
+    0.9390681003584229,
+    0.9888888888888889
+  ],
+  "baseline": {
+    "accuracy": 0.35084745762711866,
+    "correct": 207,
+    "macro_f1": 0.3242997835940893
+  },
+  "bootstrap_replicates": 2000,
+  "bootstrap_units_by_batch": {
+    "r2a": 22,
+    "r2b": 36
+  },
+  "correct": 571,
+  "cross_partition_overlaps": {
+    "claim+evidence": 0,
+    "evidence": 0,
+    "group": 0,
+    "orig_id": 0,
+    "source_title": 0
+  },
+  "harmed": 3,
+  "improved": 367,
+  "macro_f1": 0.968508531002913,
+  "macro_f1_ci95": [
+    0.9405445855815426,
+    0.9889892036949203
+  ],
+  "predicted": 590
+}

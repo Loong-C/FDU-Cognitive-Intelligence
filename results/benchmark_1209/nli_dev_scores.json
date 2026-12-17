@@ -1,0 +1,173 @@
+{
+  "development_sha256": "642b9acbc74645f324debd9ed40bf12e4878b86b2c8b1ad8b23a6a4ca0d580ba",
+  "methods": {
+    "local-sample-4/direct": {
+      "sha256": "e75582ee0cf6cf99832cf165a110f01ca0bcdc480f6f6c053e4fbc0740346d58",
+      "all": {
+        "correct": 38,
+        "total": 84,
+        "accuracy": 0.4523809523809524,
+        "macro_f1": 0.4199346405228758
+      },
+      "r2a": {
+        "correct": 19,
+        "total": 40,
+        "accuracy": 0.475,
+        "macro_f1": 0.46685492922052063
+      },
+      "r2b": {
+        "correct": 19,
+        "total": 44,
+        "accuracy": 0.4318181818181818,
+        "macro_f1": 0.377410210883718
+      }
+    },
+    "local-sample-4/scope": {
+      "sha256": "0073b6eb38e532c87f8bf7002ecbc56db71c3e7eac249fe0960e764843f01ae6",
+      "all": {
+        "correct": 36,
+        "total": 84,
+        "accuracy": 0.42857142857142855,
+        "macro_f1": 0.38551317963082665
+      },
+      "r2a": {
+        "correct": 18,
+        "total": 40,
+        "accuracy": 0.45,
+        "macro_f1": 0.41200510855683276
+      },
+      "r2b": {
+        "correct": 18,
+        "total": 44,
+        "accuracy": 0.4090909090909091,
+        "macro_f1": 0.3594170611714471
+      }
+    },
+    "local-sample-10000/direct": {
+      "sha256": "a89d9e1357e1bc085f2e1f3dc3d89610ed267da30813244bfdb7619e10744113",
+      "all": {
+        "correct": 285,
+        "total": 639,
+        "accuracy": 0.4460093896713615,
+        "macro_f1": 0.44146116865257085
+      },
+      "r2a": {
+        "correct": 172,
+        "total": 360,
+        "accuracy": 0.4777777777777778,
+        "macro_f1": 0.48284822323571946
+      },
+      "r2b": {
+        "correct": 113,
+        "total": 279,
+        "accuracy": 0.4050179211469534,
+        "macro_f1": 0.36861837193682084
+      }
+    },
+    "local-sample-10000/dual": {
+      "sha256": "76c4aca121a8ab3079a0c16903749a6f7cc8a9eb1f9ff0edc8abbe42bbf4613a",
+      "all": {
+        "correct": 263,
+        "total": 639,
+        "accuracy": 0.41158059467918623,
+        "macro_f1": 0.381299070871076
+      },
+      "r2a": {
+        "correct": 171,
+        "total": 360,
+        "accuracy": 0.475,
+        "macro_f1": 0.4446411321536432
+      },
+      "r2b": {
+        "correct": 92,
+        "total": 279,
+        "accuracy": 0.32974910394265233,
+        "macro_f1": 0.2877065641667412
+      }
+    },
+    "local-sample-10000/examples": {
+      "sha256": "e42d28463ed1d3650d4fe993e116e0f29c9323d5b2181c22f25e4c8e3d5cb7fb",
+      "all": {
+        "correct": 280,
+        "total": 639,
+        "accuracy": 0.4381846635367762,
+        "macro_f1": 0.4217446887260345
+      },
+      "r2a": {
+        "correct": 172,
+        "total": 360,
+        "accuracy": 0.4777777777777778,
+        "macro_f1": 0.47366331515604126
+      },
+      "r2b": {
+        "correct": 108,
+        "total": 279,
+        "accuracy": 0.3870967741935484,
+        "macro_f1": 0.33434574578739334
+      }
+    },
+    "local-sample-10000/scope": {
+      "sha256": "f96c2d275d42811c198ae134fe2e5e5c005b93f85784c2e6e87ad93b87ad099f",
+      "all": {
+        "correct": 267,
+        "total": 639,
+        "accuracy": 0.41784037558685444,
+        "macro_f1": 0.39695431548620336
+      },
+      "r2a": {
+        "correct": 153,
+        "total": 360,
+        "accuracy": 0.425,
+        "macro_f1": 0.4192065456704724
+      },
+      "r2b": {
+        "correct": 114,
+        "total": 279,
+        "accuracy": 0.40860215053763443,
+        "macro_f1": 0.3603664416586307
+      }
+    },
+    "deberta-dev/full": {
+      "sha256": "e03dd2d891204565c7eb91cb191bd38b313fc3693f2ccd97d4f1050b69cbe4f7",
+      "all": {
+        "correct": 267,
+        "total": 639,
+        "accuracy": 0.41784037558685444,
+        "macro_f1": 0.39836055354182615
+      },
+      "r2a": {
+        "correct": 139,
+        "total": 360,
+        "accuracy": 0.3861111111111111,
+        "macro_f1": 0.37119683782834106
+      },
+      "r2b": {
+        "correct": 128,
+        "total": 279,
+        "accuracy": 0.45878136200716846,
+        "macro_f1": 0.4331529836116992
+      }
+    },
+    "deberta-dev/sentences": {
+      "sha256": "62230931d94370c0e6f5b73f4d6445aac57efd21736b94b31e23a8e524d359ea",
+      "all": {
+        "correct": 282,
+        "total": 639,
+        "accuracy": 0.4413145539906103,
+        "macro_f1": 0.412668217629275
+      },
+      "r2a": {
+        "correct": 147,
+        "total": 360,
+        "accuracy": 0.4083333333333333,
+        "macro_f1": 0.39180371296619443
+      },
+      "r2b": {
+        "correct": 135,
+        "total": 279,
+        "accuracy": 0.4838709677419355,
+        "macro_f1": 0.4350581920675378
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+--- a/scripts/research/prompts.py
++++ b/scripts/research/prompts.py
+@@ -141,20 +141,4 @@
+ 3. Schedule/plan vs. actual outcome: A plan, intention, first notice, or revised notice by itself only states what was scheduled—it neither proves that the event occurred on the planned/revised date nor proves it did NOT occur on an earlier notice date (choose NOT ENOUGH INFO for both dates unless actual occurrence, attendance, or cancellation is confirmed).
+ 4. Quantifiers, partial samples & logical direction: A one-way rule ("everyone who finishes A receives B") does NOT imply its converse ("receiving B proves A"); do respect valid contraposition ("not B proves not A"). For a universal claim ("all N passed/met the standard"), if only a subset was examined with no failures and the rest were not examined, the universal claim is NOT ENOUGH INFO (uninspected does not mean failed/REFUTES). Exact stated totals close a set only when every distinct member is accounted for.
+-5. Time-bounded cutoffs & recurrence: A time-bounded cutoff ("as of [date]")—even one using "only" or "never"—covers only through that date; for an undated hypothesis or a later date, subsequent change remains open (NOT ENOUGH INFO for both positive and negative claims). Similarly, one dated event or a role/state lasting until or pausing at a given date does not settle unstated earlier or later periods unless permanent exclusion is stated.
+-6. Negation & conjunctions: For a negated hypothesis, first evaluate its positive counterpart—if the positive claim is undetermined, the negated hypothesis is ALSO NOT ENOUGH INFO. For a conjunction ("A and B"), every part must follow for SUPPORTS; a genuinely contradicted part yields REFUTES; otherwise NOT ENOUGH INFO.
+-
+-Ordinary-language balance (do not over-nitpick):
+-Accept clear paraphrases, everyday idioms and understatements (e.g., "not particularly fond of" contradicts "fond of"), arithmetic/date deductions, natural narrative cause-and-effect, and clear everyday implications grounded in the text. Require a concrete substantive gap—not a far-fetched semantic loophole—before choosing NOT ENOUGH INFO."""
+-
+-EPISTEMIC_V5_CORE = """Decide whether the PREMISE entails the HYPOTHESIS (SUPPORTS), entails its logical opposite (REFUTES), or leaves it open (NOT ENOUGH INFO). Use only the PREMISE and ordinary English meaning; do not rely on external facts about specific people or events.
+-
+-Reasoning procedure:
+-Before concluding, scan EVERY sentence of the premise from start to finish and gather all clues relevant to the hypothesis—even when separated by unrelated sentences—watching carefully for indirect paraphrases, pronouns, comparative references, relative dates linked to earlier sentences, and exact stated totals. When conditional rules are present, trace multi-step rule chains carefully before concluding. Do not stop at the first relevant sentence.
+-
+-Core epistemic standards (avoid these fallacies):
+-1. Direct assertion vs. attributed/unverified report: Straightforward factual reporting by the narrator establishes what it states. By contrast, a subjective quoted remark, an unverified rumor, anonymous/tabloid post, or a second-hand/party claim that a spokesperson or office said an internal review/inquiry found p only establishes what they said—not whether p itself is true or false—unless the narrator directly asserts that an audit or investigation established p.
+-2. Distinct named individuals vs. single non-repeatable incident: A statement about one named individual is NEVER a statement against another. Whenever a passage introduces multiple named individuals (e.g., relatives or colleagues) and states that one of them won an award/prize, held a position, or performed a repeatable action—even when phrased with a definite article or focus construction—this NEVER rules out another named individual also doing so unless explicit exclusivity ("only", "sole", "neither") is stated: ALWAYS choose NOT ENOUGH INFO, never REFUTES. Reserve actor-substitution REFUTES strictly for incompatible actors/details in a single specific non-repeatable incident or mutually exclusive role where no second named individual is introduced. Treat an obvious minor spelling typo of a sole entity as the same entity.
+-3. Schedule/plan vs. actual outcome: A plan, intention, first notice, or revised notice by itself only states what was scheduled—it neither proves that the event occurred on the planned/revised date nor proves it did NOT occur on an earlier notice date (choose NOT ENOUGH INFO for both dates unless actual occurrence, attendance, or cancellation is confirmed).
+-4. Quantifiers, partial samples, open-world rules & logical direction: A one-way rule ("everyone who finishes A receives B") does NOT imply its converse ("receiving B proves A"); do respect valid contraposition ("not B proves not A"). Open-world principle (no closed-world assumption): treat enumerated facts and conditional rules as incomplete rather than exhaustive—merely failing to list or derive an attribute or relation P NEVER proves "not P" (an unlisted or underivable proposition remains NOT ENOUGH INFO, never false, and must not be fed as "not P" into another rule). For a universal claim ("all N passed/met the standard"), if only a subset was examined with no failures and the rest were not examined, the universal claim is NOT ENOUGH INFO (uninspected does not mean failed/REFUTES). Exact stated totals close a set only when every distinct member is accounted for.
+ 5. Time-bounded cutoffs & recurrence: A time-bounded cutoff ("as of [date]")—even one using "only" or "never"—covers only through that date; for an undated hypothesis or a later date, subsequent change remains open (NOT ENOUGH INFO for both positive and negative claims). Similarly, one dated event or a role/state lasting until or pausing at a given date does not settle unstated earlier or later periods unless permanent exclusion is stated.
+ 6. Negation & conjunctions: For a negated hypothesis, first evaluate its positive counterpart—if the positive claim is undetermined, the negated hypothesis is ALSO NOT ENOUGH INFO. For a conjunction ("A and B"), every part must follow for SUPPORTS; a genuinely contradicted part yields REFUTES; otherwise NOT ENOUGH INFO.
+@@ -188,6 +172,4 @@
+     elif mode == "epistemic_v4":
+         sys_txt = EPISTEMIC_V4_CORE + (CHOICE_ENDING if choice else ENDING_REASON)
+-    elif mode == "epistemic_v5":
+-        sys_txt = EPISTEMIC_V5_CORE + (CHOICE_ENDING if choice else ENDING_REASON)
+     elif mode == "audit_v2":
+         sys_txt = AUDIT_V2_CORE + (CHOICE_ENDING if choice else ENDING_REASON)
+@@ -314,37 +296,2 @@
+         {"role": "user", "content": user},
+     ]
+-
+-
+-BFGV_V3_SOUNDNESS_SYSTEM = """You are a strict, disciplined NLI structural fallacy auditor. A first-pass reader has already judged the PREMISE and HYPOTHESIS and reached a decisive verdict (SUPPORTS or REFUTES) with a brief explanation.
+-
+-Your ONLY job is to check whether the first-pass verdict commits one of FIVE specific structural evidential fallacies (F1-F5), OR an outright polarity/factual reversal (POLARITY):
+-
+-- F1 (Unverified / second-hand attribution): Treating a rumor, anonymous/tabloid post, quoted subjective opinion, or a party/spokesperson's claim that an inquiry or review found p as narrator-confirmed fact about p (or not-p). NOTE: Do NOT trigger F1 when the narrator directly asserts a fact OR directly states that a published review, audit, or investigation established/revealed/demonstrated p.
+-- F2 (Non-exclusivity across distinct named individuals): Concluding REFUTES solely because a distinct named individual (e.g., a relative, cousin, sibling, or colleague) won an award/prize, held a role, or performed a repeatable action—even when phrased with "the" or a focus construction—without an explicit exclusivity restriction ("only", "sole", "neither") ruling out the hypothesis's subject.
+-- F3 (Time-bounded cutoff or recurrence): Extending a time-bounded statement ("as of [date]", even if it says "only" or "never") to an undated hypothesis or a later date, OR treating a role/state lasting until or pausing at a given date as proving non-service/non-recurrence in an unstated earlier or later period without permanent exclusion.
+-- F4 (Unconfirmed plan or revised schedule): Treating a plan, first notice, or revised notice as proving actual occurrence on the scheduled date or non-occurrence on an earlier notice date, when actual occurrence, attendance, or cancellation is NOT confirmed anywhere in the premise. (Check the entire premise first: if actual occurrence on a different date IS stated, F4 does NOT apply.)
+-- F5 (Converse, partial inspection, or closed-world assumption): Reversing a one-way rule (A->B does not imply B->A); treating a partial inspection (only a subset examined, with none failing) as proving or refuting a universal claim ("all N passed"); OR applying a closed-world / negation-as-failure assumption to enumerated facts or conditional rules (treating an unlisted or underivable property/relation P as proving "not P", or feeding an assumed "not P" into another rule—NOTE: do NOT trigger this on everyday commonsense implications in natural prose or narratives, only on closed-world failure-to-derive reasoning over fact/rule sets).
+-- POLARITY (Direct polarity/factual error): The premise directly establishes the OPPOSITE decisive verdict (SUPPORTS <-> REFUTES) from what the first-pass reader chose.
+-
+-CRITICAL GUARDRAIL — CLOSED TAXONOMY ONLY:
+-- You are STRICTLY FORBIDDEN from overturning a decisive verdict to NOT ENOUGH INFO for any reason outside F1-F5!
+-- Do NOT overturn based on general commonsense skepticism, everyday world knowledge, "absence of explicit statement" about ordinary implications in natural prose, natural paraphrases, idioms/understatements, narrative cause-and-effect, arithmetic/date deductions, or actor substitution in a single specific non-repeatable incident where no second named candidate is introduced.
+-- If NONE of F1-F5 or POLARITY genuinely applies, you MUST output FALLACY: NONE and CONFIRM the first-pass verdict.
+-
+-Inspect the full PREMISE directly before deciding. Output exactly three lines:
+-FALLACY: <NONE | F1 | F2 | F3 | F4 | F5 | POLARITY>
+-REASON: <one concise sentence>
+-FINAL: <SUPPORTS | REFUTES | NOT ENOUGH INFO>"""
+-
+-
+-def build_bfgv_v3_messages(claim, evidence, stage1_label, stage1_reason):
+-    user = (
+-        f"PREMISE:\n{evidence}\n\n"
+-        f"HYPOTHESIS:\n{claim}\n\n"
+-        f"FIRST-PASS VERDICT: {stage1_label}\n"
+-        f"FIRST-PASS ARGUMENT: {stage1_reason}"
+-    )
+-    return [
+-        {"role": "system", "content": BFGV_V3_SOUNDNESS_SYSTEM},
+-        {"role": "user", "content": user},
+-    ]

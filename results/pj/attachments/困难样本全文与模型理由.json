@@ -1,0 +1,2120 @@
+[
+  {
+    "sample": {
+      "id": "e_8cd325ba12347b9a",
+      "group": "g_cdaf413af8467006",
+      "claim": "Brandi Carlile secretly adopted a rescue dog named Whiskey.",
+      "evidence": "Her personal assistant dismissed as baseless the reports that Brandi Carlile had secretly adopted a rescue dog named Whiskey.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "DENIAL",
+      "variant": "baseless",
+      "source_title": "Brandi Carlile",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "short"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_8cd325ba12347b9a",
+        "group": "g_cdaf413af8467006",
+        "mechanism": "DENIAL",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T10:57:30+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Brandi Carlile's personal assistant dismissed the reports of her secretly adopting a rescue dog named Whiskey as \"baseless.\" By labeling the reports as baseless, the assistant is asserting that the event did not happen. Therefore, the evidence contradicts the claim that she did adopt the dog.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-833af61ce335bf9d",
+          "object": "chat.completion",
+          "created": 1793069849,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Brandi Carlile's personal assistant dismissed the reports of her secretly adopting a rescue dog named Whiskey as \"baseless.\" By labeling the reports as baseless, the assistant is asserting that the event did not happen. Therefore, the evidence contradicts the claim that she did adopt the dog.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 207,
+            "total_tokens": 277,
+            "completion_tokens": 70,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 7.63866489999964,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_8cd325ba12347b9a",
+        "group": "g_cdaf413af8467006",
+        "mechanism": "DENIAL",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T08:41:11+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Brandi Carlile's personal assistant dismissed the reports of her secretly adopting a rescue dog named Whiskey as \"baseless.\" This means the assistant claims the reports are false or unfounded. However, the evidence only provides the assistant's opinion or statement; it does not provide objective facts confirming or denying whether the adoption actually took place. Therefore, based strictly on the provided text, we cannot determine if the claim is true or false, only that a specific person denies it.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-ad60314fba8eb35f",
+          "object": "chat.completion",
+          "created": 1793234471,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Brandi Carlile's personal assistant dismissed the reports of her secretly adopting a rescue dog named Whiskey as \"baseless.\" This means the assistant claims the reports are false or unfounded. However, the evidence only provides the assistant's opinion or statement; it does not provide objective facts confirming or denying whether the adoption actually took place. Therefore, based strictly on the provided text, we cannot determine if the claim is true or false, only that a specific person denies it.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 285,
+            "total_tokens": 393,
+            "completion_tokens": 108,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 8.812543600000026,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_8cd325ba12347b9a",
+        "group": "g_cdaf413af8467006",
+        "mechanism": "DENIAL",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T09:03:49+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Brandi Carlile's personal assistant \"dismissed as baseless\" the reports that she had secretly adopted a rescue dog named Whiskey. This indicates that the assistant claims the reports are false. However, the evidence only reports the assistant's statement and opinion; it does not provide independent factual confirmation that the adoption did or did not occur. The assistant's dismissal is a claim about the truth of the reports, not a definitive factual record of the event itself. Therefore, based strictly on the provided text, we cannot confirm the adoption happened, nor can we definitively prove it did not happen (as the assistant could be wrong, or the text might just be reporting a denial). The evidence does not entail the claim, nor does it logically refute it in an open-world sense where the assistant's statement is the only data point.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-87a384df224cd0fe",
+          "object": "chat.completion",
+          "created": 1793149429,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Brandi Carlile's personal assistant \"dismissed as baseless\" the reports that she had secretly adopted a rescue dog named Whiskey. This indicates that the assistant claims the reports are false. However, the evidence only reports the assistant's statement and opinion; it does not provide independent factual confirmation that the adoption did or did not occur. The assistant's dismissal is a claim about the truth of the reports, not a definitive factual record of the event itself. Therefore, based strictly on the provided text, we cannot confirm the adoption happened, nor can we definitively prove it did not happen (as the assistant could be wrong, or the text might just be reporting a denial). The evidence does not entail the claim, nor does it logically refute it in an open-world sense where the assistant's statement is the only data point.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 907,
+            "total_tokens": 1086,
+            "completion_tokens": 179,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 21.535377400000016,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_8cd325ba12347b9a",
+        "group": "g_cdaf413af8467006",
+        "mechanism": "DENIAL",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T13:46:49+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that a personal assistant \"dismissed as baseless the reports\" that Brandi Carlile adopted the dog. This establishes that the assistant made a specific statement denying the truth of the reports. However, the assistant's denial does not logically prove that the adoption did not happen; it only proves that the assistant claimed it was false. The actual fact of whether Brandi Carlile adopted the dog is not established by the evidence, which only reports on the assistant's reaction to the rumors. Therefore, the evidence neither entails the claim nor explicitly refutes it with factual certainty regarding the event itself.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-bbc9b32eb61bd9ab",
+          "object": "chat.completion",
+          "created": 1793166410,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that a personal assistant \"dismissed as baseless the reports\" that Brandi Carlile adopted the dog. This establishes that the assistant made a specific statement denying the truth of the reports. However, the assistant's denial does not logically prove that the adoption did not happen; it only proves that the assistant claimed it was false. The actual fact of whether Brandi Carlile adopted the dog is not established by the evidence, which only reports on the assistant's reaction to the rumors. Therefore, the evidence neither entails the claim nor explicitly refutes it with factual certainty regarding the event itself.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 907,
+            "total_tokens": 1037,
+            "completion_tokens": 130,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 17.568393300000025,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_8cd325ba12347b9a",
+        "group": "g_cdaf413af8467006",
+        "mechanism": "DENIAL",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T16:50:30+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Brandi Carlile's personal assistant \"dismissed as baseless\" the reports that she had secretly adopted a rescue dog named Whiskey. This indicates that the assistant claims the reports are false. However, the evidence only provides the assistant's opinion or statement regarding the reports; it does not provide independent factual confirmation that the adoption did not occur. Under the open-world interpretation and the specific decision discipline provided, a report that a person denied or dismissed a proposition establishes that person's statement, but it does not by itself establish the proposition's negation as an objective fact. Therefore, the evidence neither entails the claim (that she did adopt the dog) nor definitively refutes it (that she did not), as we only know the assistant's dismissal of the reports, not the ground truth of the event itself.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-b8b57287c72c6c40",
+          "object": "chat.completion",
+          "created": 1793177431,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Brandi Carlile's personal assistant \"dismissed as baseless\" the reports that she had secretly adopted a rescue dog named Whiskey. This indicates that the assistant claims the reports are false. However, the evidence only provides the assistant's opinion or statement regarding the reports; it does not provide independent factual confirmation that the adoption did not occur. Under the open-world interpretation and the specific decision discipline provided, a report that a person denied or dismissed a proposition establishes that person's statement, but it does not by itself establish the proposition's negation as an objective fact. Therefore, the evidence neither entails the claim (that she did adopt the dog) nor definitively refutes it (that she did not), as we only know the assistant's dismissal of the reports, not the ground truth of the event itself.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 907,
+            "total_tokens": 1083,
+            "completion_tokens": 176,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 23.11495549999745,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_de5850002a981ff4",
+      "group": "g_88b2bb7bd783671a",
+      "claim": "Marianne Faithfull won a Grammy Award for Best New Artist.",
+      "evidence": "John Faithfull is the only one in the family who won a Grammy Award for Best New Artist.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "LOOKALIKE",
+      "variant": "only_in_family",
+      "source_title": "Marianne Faithfull",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "short"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_de5850002a981ff4",
+        "group": "g_88b2bb7bd783671a",
+        "mechanism": "LOOKALIKE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T10:57:38+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that John Faithfull is the *only* person in the family who won a Grammy Award for Best New Artist. This explicitly excludes any other family member, including Marianne Faithfull, from having won that specific award. Therefore, the claim that Marianne Faithfull won the award contradicts the evidence.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-96ac169bf22b6047",
+          "object": "chat.completion",
+          "created": 1793069857,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that John Faithfull is the *only* person in the family who won a Grammy Award for Best New Artist. This explicitly excludes any other family member, including Marianne Faithfull, from having won that specific award. Therefore, the claim that Marianne Faithfull won the award contradicts the evidence.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 203,
+            "total_tokens": 274,
+            "completion_tokens": 71,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 6.963553499999762,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_de5850002a981ff4",
+        "group": "g_88b2bb7bd783671a",
+        "mechanism": "LOOKALIKE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T08:41:20+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that John Faithfull is the **only** person in the family who won a Grammy Award for Best New Artist. The claim asserts that Marianne Faithfull won this specific award. Since Marianne Faithfull is a member of the Faithfull family, the statement that John is the *only* one to win contradicts the claim that Marianne also won.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-ae97bb900b9abec6",
+          "object": "chat.completion",
+          "created": 1793234480,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that John Faithfull is the **only** person in the family who won a Grammy Award for Best New Artist. The claim asserts that Marianne Faithfull won this specific award. Since Marianne Faithfull is a member of the Faithfull family, the statement that John is the *only* one to win contradicts the claim that Marianne also won.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 281,
+            "total_tokens": 363,
+            "completion_tokens": 82,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 8.350588099999982,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_de5850002a981ff4",
+        "group": "g_88b2bb7bd783671a",
+        "mechanism": "LOOKALIKE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T09:03:59+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"John Faithfull is the **only one** in the family who won a Grammy Award for Best New Artist.\" This explicitly excludes any other member of the family from having won this specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the statement that John is the *only* one to win contradicts the claim that Marianne also won.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-a4c538cf38d3fb0f",
+          "object": "chat.completion",
+          "created": 1793149439,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"John Faithfull is the **only one** in the family who won a Grammy Award for Best New Artist.\" This explicitly excludes any other member of the family from having won this specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the statement that John is the *only* one to win contradicts the claim that Marianne also won.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 903,
+            "total_tokens": 1003,
+            "completion_tokens": 100,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 11.181948899999952,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_de5850002a981ff4",
+        "group": "g_88b2bb7bd783671a",
+        "mechanism": "LOOKALIKE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T13:47:00+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"John Faithfull is the **only one** in the family who won a Grammy Award for Best New Artist.\" This explicitly excludes any other member of the family from having won that specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the claim that she won the award contradicts the evidence which limits the winner to John alone.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-9489212b6f78dd3e",
+          "object": "chat.completion",
+          "created": 1793166421,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"John Faithfull is the **only one** in the family who won a Grammy Award for Best New Artist.\" This explicitly excludes any other member of the family from having won that specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the claim that she won the award contradicts the evidence which limits the winner to John alone.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 903,
+            "total_tokens": 1000,
+            "completion_tokens": 97,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 11.714550500000769,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_de5850002a981ff4",
+        "group": "g_88b2bb7bd783671a",
+        "mechanism": "LOOKALIKE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T16:50:41+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"John Faithfull is the only one in the family who won a Grammy Award for Best New Artist.\" The phrase \"only one in the family\" explicitly excludes all other members of the family from having won this specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the evidence directly contradicts the claim that she won the award.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-8a9881ac4c18c566",
+          "object": "chat.completion",
+          "created": 1793177442,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"John Faithfull is the only one in the family who won a Grammy Award for Best New Artist.\" The phrase \"only one in the family\" explicitly excludes all other members of the family from having won this specific award. Since Marianne Faithfull is a member of the Faithfull family (implied by the shared surname and the context of \"the family\"), the evidence directly contradicts the claim that she won the award.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 903,
+            "total_tokens": 1000,
+            "completion_tokens": 97,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 11.509639500000048,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_7325d6294ac00a1a",
+      "group": "g_010a5df684fc2938",
+      "claim": "Melania Trump won a national architecture award in 1995.",
+      "evidence": "Melania Trump and her brother Miha Knavs attended a private university in Ljubljana in 1992. In 1995, he won a national architecture award.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "AMBIGREF",
+      "variant": "diff_gender_other_pronoun",
+      "source_title": "Melania Trump",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "short"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_7325d6294ac00a1a",
+        "group": "g_010a5df684fc2938",
+        "mechanism": "AMBIGREF",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T10:57:19+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Melania Trump and her brother Miha Knavs attended university together, but it explicitly identifies \"he\" (referring to Miha Knavs) as the one who won the national architecture award in 1995. The claim attributes this award to Melania Trump. Since the evidence assigns the award to her brother, not to her, the evidence contradicts the claim.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-961c1299016fa536",
+          "object": "chat.completion",
+          "created": 1793069838,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Melania Trump and her brother Miha Knavs attended university together, but it explicitly identifies \"he\" (referring to Miha Knavs) as the one who won the national architecture award in 1995. The claim attributes this award to Melania Trump. Since the evidence assigns the award to her brother, not to her, the evidence contradicts the claim.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 225,
+            "total_tokens": 313,
+            "completion_tokens": 88,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 10.246775700001308,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_7325d6294ac00a1a",
+        "group": "g_010a5df684fc2938",
+        "mechanism": "AMBIGREF",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T08:41:01+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"he\" (referring to Miha Knavs, Melania Trump's brother) won a national architecture award in 1995. The claim states that \"Melania Trump\" won the award. Since the evidence attributes the award to the brother, not Melania, the evidence contradicts the claim that Melania won it.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-94cf01c12bd81ee1",
+          "object": "chat.completion",
+          "created": 1793234461,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"he\" (referring to Miha Knavs, Melania Trump's brother) won a national architecture award in 1995. The claim states that \"Melania Trump\" won the award. Since the evidence attributes the award to the brother, not Melania, the evidence contradicts the claim that Melania won it.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 303,
+            "total_tokens": 381,
+            "completion_tokens": 78,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 8.45774190000003,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_7325d6294ac00a1a",
+        "group": "g_010a5df684fc2938",
+        "mechanism": "AMBIGREF",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T09:03:27+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"he\" won a national architecture award in 1995. The pronoun \"he\" refers to Miha Knavs, who is identified in the previous sentence as Melania Trump's brother. The claim attributes this award to Melania Trump. Since the evidence explicitly assigns the award to the brother (a male) and not to Melania Trump, the claim contradicts the specific attribution in the text.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-86aa816f84b38156",
+          "object": "chat.completion",
+          "created": 1793149407,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"he\" won a national architecture award in 1995. The pronoun \"he\" refers to Miha Knavs, who is identified in the previous sentence as Melania Trump's brother. The claim attributes this award to Melania Trump. Since the evidence explicitly assigns the award to the brother (a male) and not to Melania Trump, the claim contradicts the specific attribution in the text.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 925,
+            "total_tokens": 1018,
+            "completion_tokens": 93,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 12.10764590000008,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_7325d6294ac00a1a",
+        "group": "g_010a5df684fc2938",
+        "mechanism": "AMBIGREF",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T13:46:24+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Melania Trump and her brother Miha Knavs attended a private university in Ljubljana in 1992. It then states, \"In 1995, **he** won a national architecture award.\"\n\nIn the context of the previous sentence, the pronoun \"he\" refers to the male subject mentioned, which is Miha Knavs (Melania Trump is female). Therefore, the evidence attributes the award to Miha Knavs, not Melania Trump. The claim states that Melania Trump won the award. Since the evidence explicitly assigns the action to her brother, the claim is contradicted by the evidence regarding the identity of the award winner.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-a3deb223d5d7c2bc",
+          "object": "chat.completion",
+          "created": 1793166384,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Melania Trump and her brother Miha Knavs attended a private university in Ljubljana in 1992. It then states, \"In 1995, **he** won a national architecture award.\"\n\nIn the context of the previous sentence, the pronoun \"he\" refers to the male subject mentioned, which is Miha Knavs (Melania Trump is female). Therefore, the evidence attributes the award to Miha Knavs, not Melania Trump. The claim states that Melania Trump won the award. Since the evidence explicitly assigns the action to her brother, the claim is contradicted by the evidence regarding the identity of the award winner.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 925,
+            "total_tokens": 1074,
+            "completion_tokens": 149,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 16.43761219999942,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_7325d6294ac00a1a",
+        "group": "g_010a5df684fc2938",
+        "mechanism": "AMBIGREF",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T16:49:44+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"he\" won a national architecture award in 1995. The pronoun \"he\" refers to the male subject mentioned in the previous sentence, which is Melania Trump's brother, Miha Knavs. The claim attributes the award to Melania Trump. Since the evidence explicitly assigns the award to Miha Knavs and does not state that Melania Trump won it, the claim contradicts the specific attribution in the text.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-b4a8d1a8d258d942",
+          "object": "chat.completion",
+          "created": 1793177385,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"he\" won a national architecture award in 1995. The pronoun \"he\" refers to the male subject mentioned in the previous sentence, which is Melania Trump's brother, Miha Knavs. The claim attributes the award to Melania Trump. Since the evidence explicitly assigns the award to Miha Knavs and does not state that Melania Trump won it, the claim contradicts the specific attribution in the text.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 925,
+            "total_tokens": 1024,
+            "completion_tokens": 99,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 11.379362200001196,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_e4d322f586379996",
+      "group": "g_1905b1efc0b0558a",
+      "claim": "Tim Burton had won the Academy Award for Best Animated Feature before 2023.",
+      "evidence": "Beetlejuice is a 1988 American gothic comedy horror film directed by Tim Burton from a screenplay by Michael McDowell and Warren Skaaren based on a story by McDowell and Larry Wilson. The film stars Michael Keaton as Betelgeuse, along with Alec Baldwin, Geena Davis, Jeffrey Jones, Catherine O'Hara and Winona Ryder.\nThe plot revolves around Adam and Barbara Maitland, a recently deceased couple. As ghosts, they are not allowed to leave their house. They contact Betelgeuse, a sleazy \"bio-exorcist\", to scare the house's new inhabitants away. The film prominently features music from Harry Belafonte's albums Calypso and Jump Up Calypso.\nBeetlejuice was released in the United States on March 30, 1988, by Warner Bros. Pictures. The film was a critical and commercial success, grossing $84 million against a $15 million budget. Tim Burton won the Academy Award for Best Animated Feature in 2023. The film's success spawned a media franchise, consisting of an animated television series, video games, a 2018 stage musical and a 2024 sequel, Beetlejuice Beetlejuice.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "PRESUP",
+      "variant": "plain|before",
+      "source_title": "Beetlejuice",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "long"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_e4d322f586379996",
+        "group": "g_1905b1efc0b0558a",
+        "mechanism": "PRESUP",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T10:55:15+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\" The claim asserts that he had won this award *before* 2023. Since the evidence specifies the year of the win as 2023, it contradicts the assertion that the win occurred prior to that year.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-ac1dd13eab52b163",
+          "object": "chat.completion",
+          "created": 1793069715,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\" The claim asserts that he had won this award *before* 2023. Since the evidence specifies the year of the win as 2023, it contradicts the assertion that the win occurred prior to that year.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 455,
+            "total_tokens": 532,
+            "completion_tokens": 77,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 7.916392999999516,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_e4d322f586379996",
+        "group": "g_1905b1efc0b0558a",
+        "mechanism": "PRESUP",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T08:38:13+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he had already won it *before* that year.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-ac0f329db448c970",
+          "object": "chat.completion",
+          "created": 1793234293,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he had already won it *before* that year.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 533,
+            "total_tokens": 656,
+            "completion_tokens": 123,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 13.178693099999975,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_e4d322f586379996",
+        "group": "g_1905b1efc0b0558a",
+        "mechanism": "PRESUP",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T08:59:43+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning the award occurred at a time prior to the year 2023. The evidence explicitly places the winning of the award *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-82f704f68f77379f",
+          "object": "chat.completion",
+          "created": 1793149183,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning the award occurred at a time prior to the year 2023. The evidence explicitly places the winning of the award *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1155,
+            "total_tokens": 1283,
+            "completion_tokens": 128,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 14.490237799999932,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_e4d322f586379996",
+        "group": "g_1905b1efc0b0558a",
+        "mechanism": "PRESUP",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T13:42:05+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-8b477f46d98facdd",
+          "object": "chat.completion",
+          "created": 1793166125,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1155,
+            "total_tokens": 1279,
+            "completion_tokens": 124,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 13.926512199999706,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_e4d322f586379996",
+        "group": "g_1905b1efc0b0558a",
+        "mechanism": "PRESUP",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T16:44:42+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-b6b85e4357c0ce66",
+          "object": "chat.completion",
+          "created": 1793177082,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states: \"Tim Burton won the Academy Award for Best Animated Feature in 2023.\"\n\nThe claim states: \"Tim Burton had won the Academy Award for Best Animated Feature before 2023.\"\n\nThe phrase \"had won... before 2023\" implies that the event of winning occurred at a time prior to the year 2023. The evidence explicitly places the winning event *in* 2023. Therefore, the evidence contradicts the claim that he won it *before* 2023.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1155,
+            "total_tokens": 1279,
+            "completion_tokens": 124,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 13.001868600000307,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_3af48c4e223c3693",
+      "group": "g_d7f3826e202cb71a",
+      "claim": "In 2025, Shuntaro Furukawa served as president of Nintendo.",
+      "evidence": "Shuntaro Furukawa first served as president of Nintendo from 2015 to 2023.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "TEMPSCOPE",
+      "variant": "first_term",
+      "source_title": "Nintendo Switch 2",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "short"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_3af48c4e223c3693",
+        "group": "g_d7f3826e202cb71a",
+        "mechanism": "TEMPSCOPE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T11:09:36+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. The claim asserts that he served as president in 2025. Since the period of his presidency ended in 2023, which is before 2025, the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-9eaa89875d504823",
+          "object": "chat.completion",
+          "created": 1793070576,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. The claim asserts that he served as president in 2025. Since the period of his presidency ended in 2023, which is before 2025, the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 214,
+            "total_tokens": 307,
+            "completion_tokens": 93,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 10.11625339999955,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_3af48c4e223c3693",
+        "group": "g_d7f3826e202cb71a",
+        "mechanism": "TEMPSCOPE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T08:58:29+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This time frame explicitly ends in 2023. The claim asserts that he served as president in 2025. Since 2025 is after the end of his tenure specified in the evidence (2023), the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-8e365afcbf0d1ffd",
+          "object": "chat.completion",
+          "created": 1793235510,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This time frame explicitly ends in 2023. The claim asserts that he served as president in 2025. Since 2025 is after the end of his tenure specified in the evidence (2023), the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 292,
+            "total_tokens": 397,
+            "completion_tokens": 105,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 10.42439360000003,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_3af48c4e223c3693",
+        "group": "g_d7f3826e202cb71a",
+        "mechanism": "TEMPSCOPE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T09:32:50+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This establishes a specific time frame for his tenure. The claim asserts that he served as president in 2025. Since 2025 is outside the range of 2015–2023, and the evidence defines the end of his service as 2023, the claim contradicts the provided timeline. Under the open-world interpretation, the evidence explicitly bounds his service period, making it impossible for him to have served in 2025 based on the text provided.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-9095b1345176bfd5",
+          "object": "chat.completion",
+          "created": 1793151170,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This establishes a specific time frame for his tenure. The claim asserts that he served as president in 2025. Since 2025 is outside the range of 2015–2023, and the evidence defines the end of his service as 2023, the claim contradicts the provided timeline. Under the open-world interpretation, the evidence explicitly bounds his service period, making it impossible for him to have served in 2025 based on the text provided.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 914,
+            "total_tokens": 1054,
+            "completion_tokens": 140,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 16.809143199999653,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_3af48c4e223c3693",
+        "group": "g_d7f3826e202cb71a",
+        "mechanism": "TEMPSCOPE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T14:47:08+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This establishes a specific time frame for his tenure. The claim asserts that he served as president in 2025. Since 2025 is outside the range of 2015–2023, and the evidence defines the end of his service as 2023, the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-902ad3b9d5cd65d5",
+          "object": "chat.completion",
+          "created": 1793170028,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This establishes a specific time frame for his tenure. The claim asserts that he served as president in 2025. Since 2025 is outside the range of 2015–2023, and the evidence defines the end of his service as 2023, the evidence contradicts the claim that he was serving in that role in 2025.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 914,
+            "total_tokens": 1032,
+            "completion_tokens": 118,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 41.04814319999787,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_3af48c4e223c3693",
+        "group": "g_d7f3826e202cb71a",
+        "mechanism": "TEMPSCOPE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T17:21:53+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This explicitly defines the end of his tenure as 2023. The claim states that he served as president in 2025. Since 2025 is after 2023, and the evidence provides a specific end date for his service, the claim contradicts the timeline established in the evidence.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-8135918addc3571b",
+          "object": "chat.completion",
+          "created": 1793179313,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that Shuntaro Furukawa served as president of Nintendo from 2015 to 2023. This explicitly defines the end of his tenure as 2023. The claim states that he served as president in 2025. Since 2025 is after 2023, and the evidence provides a specific end date for his service, the claim contradicts the timeline established in the evidence.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 914,
+            "total_tokens": 1016,
+            "completion_tokens": 102,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 12.572656800002733,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_107863750565aa1a",
+      "group": "g_73c0fd01f26c9730",
+      "claim": "Lindsey is one of Jim Harbaugh's children.",
+      "evidence": "James Joseph Harbaugh ( HAR-baw; born December 23, 1963) is an American professional football coach and former quarterback who is the head coach for the Los Angeles Chargers of the National Football League (NFL). He previously served as the head coach at the University of Michigan from 2015 to 2023, the San Francisco 49ers from 2011 to 2014, Stanford University from 2007 to 2010, and the University of San Diego from 2004 to 2006. Harbaugh played college football at Michigan from 1983 to 1986 and in the National Football League (NFL) for 14 seasons from 1987 to 2000, with his longest tenure (1987–1993) as a player with the Chicago Bears.\nHarbaugh was born in Toledo, Ohio. Jim Harbaugh has two children born in the 1990s: Carter and Bryson. His father, Jack Harbaugh, was a football coach, and the family lived in Ohio, Kentucky, Iowa, Michigan, and California. He attended high school in Ann Arbor, Michigan, and Palo Alto, California, when his father was an assistant coach at Michigan and Stanford, respectively. After graduation from high school in Palo Alto in 1982, Harbaugh returned to Ann Arbor and enrolled at the University of Michigan and played quarterback for the Wolverines, starting for three seasons. As a fifth-year senior in 1986, he led Michigan to the 1987 Rose Bowl and was a Heisman Trophy finalist, finishing third.\nThe Chicago Bears selected Harbaugh in the first round of the 1987 NFL draft. He played 14 years as a quarterback in the NFL, with Chicago from 1987 to 1993, the Indianapolis Colts from 1994 to 1997, the Baltimore Ravens in 1998, and the San Diego Chargers in 1999 to 2000. He first became a regular starting quarterback in 1990 with Chicago. In 1995 with Indianapolis, he led the Colts to the AFC Championship Game, was selected to the Pro Bowl and was honored as NFL Comeback Player of the Year.",
+      "label": "NOT ENOUGH INFO",
+      "category": "challenge",
+      "mechanism": "SETCLOSE",
+      "variant": "subset_count",
+      "source_title": "Jim Harbaugh",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "long"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_107863750565aa1a",
+        "group": "g_73c0fd01f26c9730",
+        "mechanism": "SETCLOSE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-27T11:27:00+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" It does not mention a child named Lindsey. Since the evidence explicitly lists the names of his two children and Lindsey is not among them, the claim is contradicted by the provided text.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-b30249fd88290d3f",
+          "object": "chat.completion",
+          "created": 1793071620,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" It does not mention a child named Lindsey. Since the evidence explicitly lists the names of his two children and Lindsey is not among them, the claim is contradicted by the provided text.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 687,
+            "total_tokens": 757,
+            "completion_tokens": 70,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 7.053711700000349,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_107863750565aa1a",
+        "group": "g_73c0fd01f26c9730",
+        "mechanism": "SETCLOSE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-29T09:18:03+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" It does not mention a child named Lindsey. Since the evidence explicitly lists the names of his two children and Lindsey is not among them, the claim that Lindsey is one of his children is contradicted by the specific information provided in the text regarding his offspring.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-b65a5f41038eea1a",
+          "object": "chat.completion",
+          "created": 1793236683,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" It does not mention a child named Lindsey. Since the evidence explicitly lists the names of his two children and Lindsey is not among them, the claim that Lindsey is one of his children is contradicted by the specific information provided in the text regarding his offspring.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 765,
+            "total_tokens": 849,
+            "completion_tokens": 84,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 9.057413300000007,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_107863750565aa1a",
+        "group": "g_73c0fd01f26c9730",
+        "mechanism": "SETCLOSE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T10:08:13+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This provides an exhaustive list of his children, identifying them specifically as Carter and Bryson. The claim asserts that Lindsey is one of his children. Since the evidence explicitly names the two children and does not include Lindsey, and implies these are the only two (by stating \"has two children...: [List]\"), the claim contradicts the specific information provided in the text regarding the identity of his children.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-a68867f51d889377",
+          "object": "chat.completion",
+          "created": 1793153293,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This provides an exhaustive list of his children, identifying them specifically as Carter and Bryson. The claim asserts that Lindsey is one of his children. Since the evidence explicitly names the two children and does not include Lindsey, and implies these are the only two (by stating \"has two children...: [List]\"), the claim contradicts the specific information provided in the text regarding the identity of his children.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1387,
+            "total_tokens": 1501,
+            "completion_tokens": 114,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 13.867745499999728,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_107863750565aa1a",
+        "group": "g_73c0fd01f26c9730",
+        "mechanism": "SETCLOSE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T16:02:05+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This provides an exhaustive list of his children. Since Lindsey is not included in this list, the claim that Lindsey is one of his children is contradicted by the evidence.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-92d3b050e3a4248c",
+          "object": "chat.completion",
+          "created": 1793174526,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This provides an exhaustive list of his children. Since Lindsey is not included in this list, the claim that Lindsey is one of his children is contradicted by the evidence.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1387,
+            "total_tokens": 1454,
+            "completion_tokens": 67,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 7.5335722000017995,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_107863750565aa1a",
+        "group": "g_73c0fd01f26c9730",
+        "mechanism": "SETCLOSE",
+        "gold": "NOT ENOUGH INFO",
+        "timestamp": "2026-10-28T17:58:20+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This sentence explicitly enumerates his children as Carter and Bryson. The claim states that \"Lindsey is one of Jim Harbaugh's children.\" Since the evidence provides a specific list of his children (Carter and Bryson) and does not mention Lindsey, and typically such biographical summaries list all known children, the claim that Lindsey is a child is not supported by the text. However, strictly speaking, the text says he has \"two children... Carter and Bryson.\" It does not explicitly say he has *only* two children, nor does it explicitly state he does *not* have a child named Lindsey. But in the context of fact-checking against provided evidence, if the evidence lists specific children and the claim introduces a different name not in that list, we must look for contradiction or lack of support.\n\nLet's re-read carefully: \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\"\nThis establishes the existence of Carter and Bryson. It does not explicitly exclude other children, but it defines the set of children born in the 1990s as those two. If Lindsey were a child, she would likely be mentioned if she were born in the 1990s, or the count \"two children\" would be inaccurate if she existed. The phrase \"has two children...: Carter and Bryson\" implies that the total number of children is two, and their names are Carter and Bryson. Therefore, Lindsey is not one of them.\n\nIf the evidence states he has *two* children and names them *Carter and Bryson*, then any claim that a third person (Lindsey) is one of his children contradicts the explicit count and enumeration provided in the evidence. The evidence establishes the set of his children as {Carter, Bryson}. Lindsey is not in this set.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-b1e7fa053d2c71cf",
+          "object": "chat.completion",
+          "created": 1793181501,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\" This sentence explicitly enumerates his children as Carter and Bryson. The claim states that \"Lindsey is one of Jim Harbaugh's children.\" Since the evidence provides a specific list of his children (Carter and Bryson) and does not mention Lindsey, and typically such biographical summaries list all known children, the claim that Lindsey is a child is not supported by the text. However, strictly speaking, the text says he has \"two children... Carter and Bryson.\" It does not explicitly say he has *only* two children, nor does it explicitly state he does *not* have a child named Lindsey. But in the context of fact-checking against provided evidence, if the evidence lists specific children and the claim introduces a different name not in that list, we must look for contradiction or lack of support.\n\nLet's re-read carefully: \"Jim Harbaugh has two children born in the 1990s: Carter and Bryson.\"\nThis establishes the existence of Carter and Bryson. It does not explicitly exclude other children, but it defines the set of children born in the 1990s as those two. If Lindsey were a child, she would likely be mentioned if she were born in the 1990s, or the count \"two children\" would be inaccurate if she existed. The phrase \"has two children...: Carter and Bryson\" implies that the total number of children is two, and their names are Carter and Bryson. Therefore, Lindsey is not one of them.\n\nIf the evidence states he has *two* children and names them *Carter and Bryson*, then any claim that a third person (Lindsey) is one of his children contradicts the explicit count and enumeration provided in the evidence. The evidence establishes the set of his children as {Carter, Bryson}. Lindsey is not in this set.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1387,
+            "total_tokens": 1806,
+            "completion_tokens": 419,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 52.16923189999943,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  },
+  {
+    "sample": {
+      "id": "e_c802018beea08dd8",
+      "group": "g_f43724cfd7c16086",
+      "claim": "Brian Kilmeade is one of Pete Hegseth's co-hosts on Fox & Friends Weekend.",
+      "evidence": "Peter Brian Hegseth (born June 6, 1980) is an American government official, veteran, and former television personality who has been serving as the 29th United States secretary of defense since 2025.\nHegseth studied politics at Princeton University, where he was the publisher of The Princeton Tory, a conservative student newspaper. In 2003, he was commissioned as an infantry officer in the Minnesota Army National Guard, serving at Guantanamo Bay Naval Base and deployed to Iraq and Afghanistan. Hegseth worked for several organizations after leaving Iraq, including as an executive director at Vets For Freedom and Concerned Veterans for America. He became a contributor to Fox News in 2014. Hegseth served as an advisor to President Donald Trump after supporting his campaign in 2016. Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich. He has written several books, including American Crusade (2020) and The War on Warriors (2024).\nIn November 2024, then-President-elect Trump named Hegseth as his nominee for secretary of defense. In a Senate Committee on Armed Services hearing days before Trump's second inauguration, Hegseth faced allegations of sexual misconduct, financial mismanagement, and excessive drinking. Hegseth was confirmed by the Senate that month, with the vice president, JD Vance, casting a tie-breaking vote. It was only the second time in U.S. history that a Cabinet nominee's confirmation was decided by a vice president, following Betsy DeVos during the first Trump administration in 2017. Hegseth is the second-youngest secretary of defense after Donald Rumsfeld, who first occupied the position in the Ford administration.",
+      "label": "REFUTES",
+      "category": "challenge",
+      "mechanism": "SETCLOSE",
+      "variant": "closed_count",
+      "source_title": "Pete Hegseth",
+      "human_review_status": "adjudicated",
+      "evidence_condition": "long"
+    },
+    "predictions": {
+      "baseline": {
+        "id": "e_c802018beea08dd8",
+        "group": "g_f43724cfd7c16086",
+        "mechanism": "SETCLOSE",
+        "gold": "REFUTES",
+        "timestamp": "2026-10-27T11:11:01+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. Since the evidence explicitly lists the two co-hosts and Brian Kilmeade is not among them, the claim contradicts the information provided in the evidence.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-961a440241bee119",
+          "object": "chat.completion",
+          "created": 1793070661,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. Since the evidence explicitly lists the two co-hosts and Brian Kilmeade is not among them, the claim contradicts the information provided in the evidence.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 562,
+            "total_tokens": 637,
+            "completion_tokens": 75,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 8.407895800000915,
+        "failed_request_attempts": []
+      },
+      "general": {
+        "id": "e_c802018beea08dd8",
+        "group": "g_f43724cfd7c16086",
+        "mechanism": "SETCLOSE",
+        "gold": "REFUTES",
+        "timestamp": "2026-10-29T08:59:51+08:00",
+        "prediction": "REFUTES",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. While the evidence confirms Hegseth was a television personality and contributor to Fox News, it explicitly lists his co-hosts as Bartiromo and Pavlich, which contradicts the claim that Brian Kilmeade is one of his co-hosts (assuming the claim implies the specific co-hosts mentioned in the text or that Kilmeade is one of the *two* listed). More strictly, the evidence provides a definitive list of his two co-hosts, and Brian Kilmeade is not on that list. Therefore, the evidence contradicts the claim that Kilmeade is one of his co-hosts (specifically in the context of the show where he had two co-hosts).\n\nHowever, let's look closer. The claim says \"Brian Kilmeade is one of Pete Hegseth's co-hosts on Fox & Friends Weekend.\" The evidence says \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not explicitly name the show \"Fox & Friends Weekend\" in that sentence, but it links Hegseth to Fox News. If Hegseth had *only* two co-hosts, and they were Bartiromo and Pavlich, then Kilmeade is not one of them. The evidence establishes the identity of the two co-hosts. The claim asserts Kilmeade is one of them. This is a direct contradiction regarding the identity of the co-hosts.\n\nVerdict: REFUTES",
+        "raw_response": {
+          "id": "chatcmpl-95e9c4014be27acf",
+          "object": "chat.completion",
+          "created": 1793235591,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. While the evidence confirms Hegseth was a television personality and contributor to Fox News, it explicitly lists his co-hosts as Bartiromo and Pavlich, which contradicts the claim that Brian Kilmeade is one of his co-hosts (assuming the claim implies the specific co-hosts mentioned in the text or that Kilmeade is one of the *two* listed). More strictly, the evidence provides a definitive list of his two co-hosts, and Brian Kilmeade is not on that list. Therefore, the evidence contradicts the claim that Kilmeade is one of his co-hosts (specifically in the context of the show where he had two co-hosts).\n\nHowever, let's look closer. The claim says \"Brian Kilmeade is one of Pete Hegseth's co-hosts on Fox & Friends Weekend.\" The evidence says \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not explicitly name the show \"Fox & Friends Weekend\" in that sentence, but it links Hegseth to Fox News. If Hegseth had *only* two co-hosts, and they were Bartiromo and Pavlich, then Kilmeade is not one of them. The evidence establishes the identity of the two co-hosts. The claim asserts Kilmeade is one of them. This is a direct contradiction regarding the identity of the co-hosts.\n\nVerdict: REFUTES",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 640,
+            "total_tokens": 977,
+            "completion_tokens": 337,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 12.65380909999999,
+        "failed_request_attempts": []
+      },
+      "v3": {
+        "id": "e_c802018beea08dd8",
+        "group": "g_f43724cfd7c16086",
+        "mechanism": "SETCLOSE",
+        "gold": "REFUTES",
+        "timestamp": "2026-10-28T09:34:27+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "To evaluate the claim, we must compare the specific details in the claim against the provided evidence.\n\n1.  **Claim Subject:** Brian Kilmeade.\n2.  **Claim Relation:** Is one of Pete Hegseth's co-hosts.\n3.  **Claim Context:** On *Fox & Friends Weekend*.\n\n**Evidence Analysis:**\n*   The evidence states: \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\"\n*   The evidence mentions Hegseth became a contributor to Fox News in 2014.\n*   The evidence does **not** mention Brian Kilmeade.\n*   The evidence does **not** mention the specific show *Fox & Friends Weekend*.\n\n**Logical Deduction:**\nThe evidence explicitly identifies Hegseth's two co-hosts as Maria Bartiromo and Katie Pavlich. It does not state that these are his *only* co-hosts in all contexts, nor does it specify the show on which they co-hosted. However, the claim asserts that Brian Kilmeade is one of his co-hosts.\n\nLet's apply the decision discipline:\n*   Does the evidence entail the claim? No. The evidence names Bartiromo and Pavlich, not Kilmeade.\n*   Does the evidence contradict the claim? The evidence says \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" This phrasing suggests a specific set of two people. If we interpret \"Hegseth's two co-hosts\" as an exhaustive list of his co-hosts for the context implied (likely the show he is known for in the text, though the text doesn't name the show), then Brian Kilmeade is not included. However, the text does not explicitly name the show *Fox & Friends Weekend*. It is possible that Hegseth has different co-hosts on different shows, or that the \"two co-hosts\" mentioned refer to a specific program not named in the text.\n*   Crucially, the evidence does not provide information about Brian Kilmeade's relationship to Hegseth. It lists two other people. It does not explicitly state that Kilmeade is *not* a co-host, nor does it state that he *is*. The statement \"Hegseth's two co-hosts are X and Y\" is often interpreted as an exhaustive list for a specific role/show. If we assume the claim refers to the same context as the evidence, the evidence lists only two people, neither of whom is Kilmeade. This would suggest a contradiction *if* the list is exhaustive for the show in question.\n*   However, the claim specifies the show *Fox & Friends Weekend*. The evidence never mentions this show. Therefore, we cannot verify if the \"two co-hosts\" mentioned in the evidence are for *Fox & Friends Weekend* or a different program. We also cannot verify if Brian Kilmeade is a co-host on *Fox & Friends Weekend* because the evidence is silent on both the show name and Kilmeade's involvement.\n\nSince the evidence does not mention Brian Kilmeade, nor does it mention *Fox & Friends Weekend*, it neither supports nor refutes the specific claim about that show and that person. The fact that the evidence lists two other co-hosts does not prove Kilmeade is not a co-host on a different show or even the same show if the list in the evidence is partial or refers to a different context not fully defined. More importantly, the lack of information about Kilmeade and the specific show means we cannot judge the truth of the claim based *only* on the provided text.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-96226cba9f219114",
+          "object": "chat.completion",
+          "created": 1793151513,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "To evaluate the claim, we must compare the specific details in the claim against the provided evidence.\n\n1.  **Claim Subject:** Brian Kilmeade.\n2.  **Claim Relation:** Is one of Pete Hegseth's co-hosts.\n3.  **Claim Context:** On *Fox & Friends Weekend*.\n\n**Evidence Analysis:**\n*   The evidence states: \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\"\n*   The evidence mentions Hegseth became a contributor to Fox News in 2014.\n*   The evidence does **not** mention Brian Kilmeade.\n*   The evidence does **not** mention the specific show *Fox & Friends Weekend*.\n\n**Logical Deduction:**\nThe evidence explicitly identifies Hegseth's two co-hosts as Maria Bartiromo and Katie Pavlich. It does not state that these are his *only* co-hosts in all contexts, nor does it specify the show on which they co-hosted. However, the claim asserts that Brian Kilmeade is one of his co-hosts.\n\nLet's apply the decision discipline:\n*   Does the evidence entail the claim? No. The evidence names Bartiromo and Pavlich, not Kilmeade.\n*   Does the evidence contradict the claim? The evidence says \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" This phrasing suggests a specific set of two people. If we interpret \"Hegseth's two co-hosts\" as an exhaustive list of his co-hosts for the context implied (likely the show he is known for in the text, though the text doesn't name the show), then Brian Kilmeade is not included. However, the text does not explicitly name the show *Fox & Friends Weekend*. It is possible that Hegseth has different co-hosts on different shows, or that the \"two co-hosts\" mentioned refer to a specific program not named in the text.\n*   Crucially, the evidence does not provide information about Brian Kilmeade's relationship to Hegseth. It lists two other people. It does not explicitly state that Kilmeade is *not* a co-host, nor does it state that he *is*. The statement \"Hegseth's two co-hosts are X and Y\" is often interpreted as an exhaustive list for a specific role/show. If we assume the claim refers to the same context as the evidence, the evidence lists only two people, neither of whom is Kilmeade. This would suggest a contradiction *if* the list is exhaustive for the show in question.\n*   However, the claim specifies the show *Fox & Friends Weekend*. The evidence never mentions this show. Therefore, we cannot verify if the \"two co-hosts\" mentioned in the evidence are for *Fox & Friends Weekend* or a different program. We also cannot verify if Brian Kilmeade is a co-host on *Fox & Friends Weekend* because the evidence is silent on both the show name and Kilmeade's involvement.\n\nSince the evidence does not mention Brian Kilmeade, nor does it mention *Fox & Friends Weekend*, it neither supports nor refutes the specific claim about that show and that person. The fact that the evidence lists two other co-hosts does not prove Kilmeade is not a co-host on a different show or even the same show if the list in the evidence is partial or refers to a different context not fully defined. More importantly, the lack of information about Kilmeade and the specific show means we cannot judge the truth of the claim based *only* on the provided text.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1262,
+            "total_tokens": 2036,
+            "completion_tokens": 774,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 331.26179779999984,
+        "failed_request_attempts": [
+          {
+            "kind": "network_error",
+            "http_status": null
+          },
+          {
+            "kind": "network_error",
+            "http_status": null
+          }
+        ],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r1": {
+        "id": "e_c802018beea08dd8",
+        "group": "g_f43724cfd7c16086",
+        "mechanism": "SETCLOSE",
+        "gold": "REFUTES",
+        "timestamp": "2026-10-28T14:52:42+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. While the evidence identifies the specific individuals who are Hegseth's co-hosts, it does not explicitly state that these are the *only* co-hosts he has ever had, nor does it explicitly deny that Brian Kilmeade is a co-host on a specific show like *Fox & Friends Weekend*. However, the claim asserts a specific relationship (Brian Kilmeade is a co-host) that is not supported by the text, which lists different individuals as his co-hosts. More importantly, the evidence does not contain any information about Brian Kilmeade or the show *Fox & Friends Weekend*. Therefore, the evidence neither confirms nor contradicts the claim; it simply lacks the necessary information to verify the specific assertion about Brian Kilmeade.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-babf02a4965dfbd5",
+          "object": "chat.completion",
+          "created": 1793170609,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade as a co-host. While the evidence identifies the specific individuals who are Hegseth's co-hosts, it does not explicitly state that these are the *only* co-hosts he has ever had, nor does it explicitly deny that Brian Kilmeade is a co-host on a specific show like *Fox & Friends Weekend*. However, the claim asserts a specific relationship (Brian Kilmeade is a co-host) that is not supported by the text, which lists different individuals as his co-hosts. More importantly, the evidence does not contain any information about Brian Kilmeade or the show *Fox & Friends Weekend*. Therefore, the evidence neither confirms nor contradicts the claim; it simply lacks the necessary information to verify the specific assertion about Brian Kilmeade.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1262,
+            "total_tokens": 1459,
+            "completion_tokens": 197,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 299.66635130000213,
+        "failed_request_attempts": [
+          {
+            "kind": "network_error",
+            "http_status": null
+          },
+          {
+            "kind": "network_error",
+            "http_status": null
+          }
+        ],
+        "prompt_version": "prompt-v3-frozen"
+      },
+      "v3r2": {
+        "id": "e_c802018beea08dd8",
+        "group": "g_f43724cfd7c16086",
+        "mechanism": "SETCLOSE",
+        "gold": "REFUTES",
+        "timestamp": "2026-10-28T17:25:05+08:00",
+        "prediction": "NOT ENOUGH INFO",
+        "evaluation_attempt": 1,
+        "status": "ok",
+        "parse_error": null,
+        "raw_text": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade. While the evidence identifies Hegseth as a former television personality and a contributor to Fox News, it does not specify the name of the show (Fox & Friends Weekend) nor does it list Brian Kilmeade as a co-host. The evidence explicitly names the two co-hosts as Bartiromo and Pavlich, but it does not provide an exhaustive list of all people who have ever co-hosted with him on any specific show, nor does it confirm or deny Brian Kilmeade's involvement. Therefore, the evidence neither supports nor refutes the specific claim about Brian Kilmeade.\n\nVerdict: NOT ENOUGH INFO",
+        "raw_response": {
+          "id": "chatcmpl-8a558d50f3589202",
+          "object": "chat.completion",
+          "created": 1793179506,
+          "model": "qwen38-27b",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The evidence states that \"Hegseth's two co-hosts are Maria Bartiromo and Katie Pavlich.\" It does not mention Brian Kilmeade. While the evidence identifies Hegseth as a former television personality and a contributor to Fox News, it does not specify the name of the show (Fox & Friends Weekend) nor does it list Brian Kilmeade as a co-host. The evidence explicitly names the two co-hosts as Bartiromo and Pavlich, but it does not provide an exhaustive list of all people who have ever co-hosted with him on any specific show, nor does it confirm or deny Brian Kilmeade's involvement. Therefore, the evidence neither supports nor refutes the specific claim about Brian Kilmeade.\n\nVerdict: NOT ENOUGH INFO",
+                "refusal": null,
+                "annotations": null,
+                "audio": null,
+                "function_call": null,
+                "reasoning": null
+              },
+              "logprobs": null,
+              "finish_reason": "stop",
+              "stop_reason": null,
+              "token_ids": null,
+              "routed_experts": null
+            }
+          ],
+          "service_tier": null,
+          "system_fingerprint": "vllm-0.30.0-tp4-04d31769",
+          "usage": {
+            "prompt_tokens": 1262,
+            "total_tokens": 1423,
+            "completion_tokens": 161,
+            "prompt_tokens_details": null,
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "prompt_logprobs": null,
+          "prompt_token_ids": null,
+          "prompt_text": null,
+          "kv_transfer_params": null,
+          "ec_transfer_params": null,
+          "metrics": null
+        },
+        "latency_seconds": 19.902527400001418,
+        "failed_request_attempts": [],
+        "prompt_version": "prompt-v3-frozen"
+      }
+    }
+  }
+]

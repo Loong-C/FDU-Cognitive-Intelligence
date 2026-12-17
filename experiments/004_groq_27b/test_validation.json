@@ -1,7 +1,0 @@
-{
-  "command": ".venv/Scripts/python.exe -m pytest -q",
-  "exit_code": 0,
-  "stdout": "........................................................................ [ 66%]\n.....................................                                    [100%]\n109 passed in 19.22s\n",
-  "stderr": "",
-  "mock_tests_are_not_model_experiment_results": true
-}

@@ -1,0 +1,21 @@
+{
+  "methods": [
+    "worlds",
+    "sources",
+    "references",
+    "lexical"
+  ],
+  "name": "semantic_v1",
+  "partition": "confirm1",
+  "sha256": {
+    "results/benchmark_1209/split.json": "17f53a725555a4d8f9eb263e84887bbb6bfabd44f4160682dedb65f780ad39c3",
+    "scripts/round2/evaluate.py": "77a9ad8ef7cbbe6c00217d58a747aaf94549d6e5acb03b4a7fefdc08c7c26d91",
+    "scripts/round2/predict.py": "8ad6dce13e90c7614d9ce962814821cec9b2e246ecc5c9939f0152851dd71106",
+    "scripts/round2/references.py": "70489abe14c8314c83a3e75fc418c53b8fdbf68abad90d98d2781aeb4121dfaf",
+    "scripts/round2/sources.py": "6835d4baae6863078e08b47b683c2bd0eafc912c295fdd5a5bf26b1f09b1c88a",
+    "scripts/round2/split.py": "7cdbde23a4fdce8d56664b0c7d270554daef516891b55f217a15da3dc442a3e2",
+    "scripts/round2/worlds.py": "1cdbd5b32df05563be0a212dc941f9e109b972c2fdd34679ae6391d778b546d6",
+    "src/ab_factcheck/common.py": "3603bc7ea7e55d542c7fb4c61e7354a46d589e2a08ae8082144e3b4a405f458b",
+    "src/ab_factcheck/metrics.py": "66a4d939d3192663c2dc897ee85851f412d8363e9b568e452f08b1e2d80c7e5f"
+  }
+}

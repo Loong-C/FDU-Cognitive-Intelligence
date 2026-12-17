@@ -1,0 +1,1 @@
+{"fallacy_codes": {"F1": 9, "F2": 89, "F3": 80, "F4": 19, "F5": 18, "NONE": 2667, "POLARITY": 1, "SKIPPED_NEI": 1260, "TRUNCATED": 264}, "final_invalids": 0, "n": 4407, "stage1_invalids": 0, "stage1_mean_tokens": 722.472657136374, "stage2_audited": 3147, "stage2_changed": 216, "stage2_mean_tokens": 557.624461084638, "total_mean_tokens": 1280.0971182210121}

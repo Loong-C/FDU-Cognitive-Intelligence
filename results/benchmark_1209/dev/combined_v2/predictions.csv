@@ -1,0 +1,640 @@
+id,group,batch,mechanism,method,gold_label,predicted_label,parse_status
+r2b_grid0001_c0,r2b_grid0001,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0001_c1,r2b_grid0001,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0001_c2,r2b_grid0001,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0001_c3,r2b_grid0001,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0001_c4,r2b_grid0001,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0001_c5,r2b_grid0001,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0002_c0,r2b_grid0002,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0002_c1,r2b_grid0002,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0002_c2,r2b_grid0002,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0002_c3,r2b_grid0002,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0002_c4,r2b_grid0002,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0002_c5,r2b_grid0002,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0007_c0,r2b_grid0007,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0007_c1,r2b_grid0007,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0007_c2,r2b_grid0007,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0007_c3,r2b_grid0007,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0007_c4,r2b_grid0007,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0007_c5,r2b_grid0007,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0007_c6,r2b_grid0007,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0007_c7,r2b_grid0007,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0012_c0,r2b_grid0012,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0012_c1,r2b_grid0012,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0012_c2,r2b_grid0012,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0012_c3,r2b_grid0012,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0012_c4,r2b_grid0012,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0012_c5,r2b_grid0012,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0012_c6,r2b_grid0012,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0023_c0,r2b_grid0023,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0023_c1,r2b_grid0023,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0023_c2,r2b_grid0023,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0023_c3,r2b_grid0023,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0023_c4,r2b_grid0023,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0023_c5,r2b_grid0023,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0023_c6,r2b_grid0023,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0038_c0,r2b_grid0038,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0038_c1,r2b_grid0038,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0038_c2,r2b_grid0038,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0038_c3,r2b_grid0038,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0038_c4,r2b_grid0038,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0038_c5,r2b_grid0038,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0038_c6,r2b_grid0038,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0057_c0,r2b_grid0057,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0057_c1,r2b_grid0057,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0057_c2,r2b_grid0057,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0057_c3,r2b_grid0057,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0057_c4,r2b_grid0057,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0057_c5,r2b_grid0057,r2b,SET,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0059_c0,r2b_grid0059,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0059_c1,r2b_grid0059,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0059_c2,r2b_grid0059,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0059_c3,r2b_grid0059,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0059_c4,r2b_grid0059,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0059_c5,r2b_grid0059,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0059_c6,r2b_grid0059,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0077_c0,r2b_grid0077,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0077_c1,r2b_grid0077,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0077_c2,r2b_grid0077,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0077_c3,r2b_grid0077,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0077_c4,r2b_grid0077,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0077_c5,r2b_grid0077,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0077_c6,r2b_grid0077,r2b,SET,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0077_c7,r2b_grid0077,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0079_c0,r2b_grid0079,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0079_c1,r2b_grid0079,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0079_c2,r2b_grid0079,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0079_c3,r2b_grid0079,r2b,SAMPLE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0079_c4,r2b_grid0079,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0079_c5,r2b_grid0079,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0084_c0,r2b_grid0084,r2b,SAMPLE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0084_c1,r2b_grid0084,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0084_c2,r2b_grid0084,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0084_c3,r2b_grid0084,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0084_c4,r2b_grid0084,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0084_c5,r2b_grid0084,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0084_c6,r2b_grid0084,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0095_c0,r2b_grid0095,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0095_c1,r2b_grid0095,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0095_c2,r2b_grid0095,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0095_c3,r2b_grid0095,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0095_c4,r2b_grid0095,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0095_c5,r2b_grid0095,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0095_c6,r2b_grid0095,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0096_c0,r2b_grid0096,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0096_c1,r2b_grid0096,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0096_c2,r2b_grid0096,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0096_c3,r2b_grid0096,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0096_c4,r2b_grid0096,r2b,HISTORY,worlds,REFUTES,REFUTES,ok
+r2b_grid0098_c0,r2b_grid0098,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0098_c1,r2b_grid0098,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0098_c2,r2b_grid0098,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0098_c3,r2b_grid0098,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0098_c4,r2b_grid0098,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0098_c5,r2b_grid0098,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0103_c0,r2b_grid0103,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0103_c1,r2b_grid0103,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0103_c2,r2b_grid0103,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0103_c3,r2b_grid0103,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0103_c4,r2b_grid0103,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0103_c5,r2b_grid0103,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0103_c6,r2b_grid0103,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0109_c0,r2b_grid0109,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0109_c1,r2b_grid0109,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0109_c2,r2b_grid0109,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0109_c3,r2b_grid0109,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0109_c4,r2b_grid0109,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0109_c5,r2b_grid0109,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0109_c6,r2b_grid0109,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0113_c0,r2b_grid0113,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0113_c1,r2b_grid0113,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0113_c2,r2b_grid0113,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0113_c3,r2b_grid0113,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0113_c4,r2b_grid0113,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0113_c5,r2b_grid0113,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0121_c0,r2b_grid0121,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0121_c1,r2b_grid0121,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0121_c2,r2b_grid0121,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0121_c3,r2b_grid0121,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0121_c4,r2b_grid0121,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0121_c5,r2b_grid0121,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0121_c6,r2b_grid0121,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0136_c0,r2b_grid0136,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0136_c1,r2b_grid0136,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0136_c2,r2b_grid0136,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0136_c3,r2b_grid0136,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0136_c4,r2b_grid0136,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0136_c5,r2b_grid0136,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0136_c6,r2b_grid0136,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0136_c7,r2b_grid0136,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0142_c0,r2b_grid0142,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0142_c1,r2b_grid0142,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0142_c2,r2b_grid0142,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0142_c3,r2b_grid0142,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0142_c4,r2b_grid0142,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0142_c5,r2b_grid0142,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0146_c0,r2b_grid0146,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0146_c1,r2b_grid0146,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0146_c2,r2b_grid0146,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0146_c3,r2b_grid0146,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0146_c4,r2b_grid0146,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0146_c5,r2b_grid0146,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0146_c6,r2b_grid0146,r2b,HISTORY,worlds,REFUTES,REFUTES,ok
+r2b_grid0154_c0,r2b_grid0154,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0154_c1,r2b_grid0154,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0154_c2,r2b_grid0154,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0154_c3,r2b_grid0154,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0154_c4,r2b_grid0154,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0154_c5,r2b_grid0154,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0154_c6,r2b_grid0154,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0165_c0,r2b_grid0165,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0165_c1,r2b_grid0165,r2b,SET,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0165_c2,r2b_grid0165,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0165_c3,r2b_grid0165,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0165_c4,r2b_grid0165,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0165_c5,r2b_grid0165,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0166_c0,r2b_grid0166,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0166_c1,r2b_grid0166,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0166_c2,r2b_grid0166,r2b,SET,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0166_c3,r2b_grid0166,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0166_c4,r2b_grid0166,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0166_c5,r2b_grid0166,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0170_c0,r2b_grid0170,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0170_c1,r2b_grid0170,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0170_c2,r2b_grid0170,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0170_c3,r2b_grid0170,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0170_c4,r2b_grid0170,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0170_c5,r2b_grid0170,r2b,BIND,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0171_c0,r2b_grid0171,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0171_c1,r2b_grid0171,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0171_c2,r2b_grid0171,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0171_c3,r2b_grid0171,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0171_c4,r2b_grid0171,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0171_c5,r2b_grid0171,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0171_c6,r2b_grid0171,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0178_c0,r2b_grid0178,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0178_c1,r2b_grid0178,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0178_c2,r2b_grid0178,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0178_c3,r2b_grid0178,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0178_c4,r2b_grid0178,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0183_c0,r2b_grid0183,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0183_c1,r2b_grid0183,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0183_c2,r2b_grid0183,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0183_c3,r2b_grid0183,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0183_c4,r2b_grid0183,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0183_c5,r2b_grid0183,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0183_c6,r2b_grid0183,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0186_c0,r2b_grid0186,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0186_c1,r2b_grid0186,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0186_c2,r2b_grid0186,r2b,BIND,worlds,REFUTES,REFUTES,ok
+r2b_grid0186_c3,r2b_grid0186,r2b,HISTORY,worlds,REFUTES,REFUTES,ok
+r2b_grid0186_c4,r2b_grid0186,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0186_c5,r2b_grid0186,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0192_c0,r2b_grid0192,r2b,FAMILY,worlds,REFUTES,REFUTES,ok
+r2b_grid0192_c1,r2b_grid0192,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0192_c2,r2b_grid0192,r2b,HISTORY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0192_c3,r2b_grid0192,r2b,SET,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0192_c4,r2b_grid0192,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0192_c5,r2b_grid0192,r2b,BIND,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0192_c6,r2b_grid0192,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0196_c0,r2b_grid0196,r2b,TENURE,worlds,REFUTES,REFUTES,ok
+r2b_grid0196_c1,r2b_grid0196,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0196_c2,r2b_grid0196,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0196_c3,r2b_grid0196,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0196_c4,r2b_grid0196,r2b,SAMPLE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0196_c5,r2b_grid0196,r2b,SOURCE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0196_c6,r2b_grid0196,r2b,PLAN,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0196_c7,r2b_grid0196,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0199_c0,r2b_grid0199,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0199_c1,r2b_grid0199,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0199_c2,r2b_grid0199,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0199_c3,r2b_grid0199,r2b,SAMPLE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0199_c4,r2b_grid0199,r2b,RULE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0199_c5,r2b_grid0199,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0199_c6,r2b_grid0199,r2b,SOURCE,worlds,REFUTES,REFUTES,ok
+r2b_grid0200_c0,r2b_grid0200,r2b,SAMPLE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0200_c1,r2b_grid0200,r2b,HISTORY,worlds,REFUTES,REFUTES,ok
+r2b_grid0200_c2,r2b_grid0200,r2b,RULE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0200_c3,r2b_grid0200,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0200_c4,r2b_grid0200,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0200_c5,r2b_grid0200,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0200_c6,r2b_grid0200,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0200_c7,r2b_grid0200,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0223_c0,r2b_grid0223,r2b,SET,worlds,REFUTES,REFUTES,ok
+r2b_grid0223_c1,r2b_grid0223,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0223_c2,r2b_grid0223,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0223_c3,r2b_grid0223,r2b,SOURCE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0223_c4,r2b_grid0223,r2b,TENURE,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0223_c5,r2b_grid0223,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0223_c6,r2b_grid0223,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0231_c0,r2b_grid0231,r2b,HISTORY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0231_c1,r2b_grid0231,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0231_c2,r2b_grid0231,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0231_c3,r2b_grid0231,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0231_c4,r2b_grid0231,r2b,PLAN,worlds,REFUTES,REFUTES,ok
+r2b_grid0231_c5,r2b_grid0231,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0231_c6,r2b_grid0231,r2b,RULE,worlds,REFUTES,REFUTES,ok
+r2b_grid0235_c0,r2b_grid0235,r2b,SET,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0235_c1,r2b_grid0235,r2b,HISTORY,worlds,REFUTES,REFUTES,ok
+r2b_grid0235_c2,r2b_grid0235,r2b,FAMILY,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0235_c3,r2b_grid0235,r2b,FAMILY,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0235_c4,r2b_grid0235,r2b,SAMPLE,worlds,REFUTES,REFUTES,ok
+r2b_grid0235_c5,r2b_grid0235,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0235_c6,r2b_grid0235,r2b,PLAN,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0235_c7,r2b_grid0235,r2b,TENURE,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0154_ext_conj,r2b_grid0154,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0109_ext_conj,r2b_grid0109,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0235_ext_conj,r2b_grid0235,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0095_ext_conj,r2b_grid0095,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0171_ext_conj,r2b_grid0171,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0002_ext_conj,r2b_grid0002,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0077_ext_conj,r2b_grid0077,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0196_ext_conj,r2b_grid0196,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0121_ext_conj,r2b_grid0121,r2b,CONJUNCTION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0079_ext_conj,r2b_grid0079,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0142_ext_conj,r2b_grid0142,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0223_ext_conj,r2b_grid0223,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0199_ext_conj,r2b_grid0199,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0012_ext_conj,r2b_grid0012,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0038_ext_conj,r2b_grid0038,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0113_ext_conj,r2b_grid0113,r2b,CONJUNCTION,worlds,REFUTES,REFUTES,ok
+r2b_grid0136_ext_conj,r2b_grid0136,r2b,CONJUNCTION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0200_ext_conj,r2b_grid0200,r2b,CONJUNCTION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0178_ext_conj,r2b_grid0178,r2b,CONJUNCTION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0186_ext_neg,r2b_grid0186,r2b,NEGATION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0103_ext_neg,r2b_grid0103,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0098_ext_neg,r2b_grid0098,r2b,NEGATION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0057_ext_neg,r2b_grid0057,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0170_ext_neg,r2b_grid0170,r2b,NEGATION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0096_ext_neg,r2b_grid0096,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0001_ext_neg,r2b_grid0001,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0166_ext_neg,r2b_grid0166,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0192_ext_neg,r2b_grid0192,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0007_ext_neg,r2b_grid0007,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0231_ext_neg,r2b_grid0231,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0023_ext_neg,r2b_grid0023,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0183_ext_neg,r2b_grid0183,r2b,NEGATION,worlds,SUPPORTS,SUPPORTS,ok
+r2b_grid0084_ext_neg,r2b_grid0084,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0146_ext_neg,r2b_grid0146,r2b,NEGATION,worlds,REFUTES,REFUTES,ok
+r2b_grid0165_ext_neg,r2b_grid0165,r2b,NEGATION,worlds,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2b_grid0059_ext_neg,r2b_grid0059,r2b,NEGATION,worlds,SUPPORTS,SUPPORTS,ok
+r2a_e_84baa92fcd7be327_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_84baa92fcd7be327_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_3a24f0fad89a3952_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_3a24f0fad89a3952_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_f9127d0ac3975698_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f9127d0ac3975698_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_811a4ee5712ad422_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_811a4ee5712ad422_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_f83739ebc530cbad_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_f83739ebc530cbad_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_d9c5258f31eb11c8_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d9c5258f31eb11c8_fn_p,r2a_g_2a0b1e4e6bab1ba8,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a54809c7c8e584a5_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a54809c7c8e584a5_fn_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_190f468ac012e115_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_190f468ac012e115_fn_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_3b5c36d941dc1b1d_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_3b5c36d941dc1b1d_fn_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_545d6f67f6ab77cc_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_545d6f67f6ab77cc_fn_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_c8ab2504ed37a6d0_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_c8ab2504ed37a6d0_fn_p,r2a_g_aa49e44c39e60bb1,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_b90f4a5d02995dfc_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_b90f4a5d02995dfc_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_004280643d4a4eb2_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_004280643d4a4eb2_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_9a212ca125f7e9e3_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_9a212ca125f7e9e3_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_9fa52d862e3a2851_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_9fa52d862e3a2851_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_21fa4d9e39de8649_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_21fa4d9e39de8649_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_92c4cc41776af441_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_92c4cc41776af441_fn_p,r2a_g_6e95a6af1f6e8272,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0b99bc0755ed9285_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0b99bc0755ed9285_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d834f1e969b831c2_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_d834f1e969b831c2_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_2cbbfdf565111b42_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_2cbbfdf565111b42_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_cf8c0e904c4c89fc_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_cf8c0e904c4c89fc_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d80392b191846330_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d80392b191846330_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f40521bfcc934b00_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_f40521bfcc934b00_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_6351e47caf759da0_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_6351e47caf759da0_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_483443534f796aa7_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_483443534f796aa7_fn_p,r2a_g_39d16dc92c0dd4b5,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_c802018beea08dd8_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,REFUTES,REFUTES,ok
+r2a_e_c802018beea08dd8_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_ecd82e61ff6a37aa_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_ecd82e61ff6a37aa_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,REFUTES,REFUTES,ok
+r2a_e_ff7e8bdbe33dddb5_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_ff7e8bdbe33dddb5_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1f9790437946aae5_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1f9790437946aae5_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_554eeba7a4197669_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_554eeba7a4197669_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,REFUTES,REFUTES,ok
+r2a_e_173be89a99f18d6e_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,lexical,REFUTES,NOT ENOUGH INFO,ok
+r2a_e_173be89a99f18d6e_fn_p,r2a_g_f43724cfd7c16086,r2a,SETCLOSE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_176c201fea846077_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_176c201fea846077_fn_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_14e27e0310ad7b3a_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_14e27e0310ad7b3a_fn_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_e428caf3877c2913_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,NOT ENOUGH INFO,SUPPORTS,ok
+r2a_e_e428caf3877c2913_fn_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,NOT ENOUGH INFO,REFUTES,ok
+r2a_e_231886f0db7cf780_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_231886f0db7cf780_fn_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_687e37de5506bba0_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,SUPPORTS,SUPPORTS,ok
+r2a_e_687e37de5506bba0_fn_p,r2a_g_49a86a67a7c152b6,r2a,AMBIGREF,references,REFUTES,REFUTES,ok
+r2a_e_e6098b3030399dd2_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e6098b3030399dd2_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_c817244b687d90e1_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_c817244b687d90e1_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_3784950c2fe518e0_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_3784950c2fe518e0_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b0ba3c99c467e965_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b0ba3c99c467e965_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1d10cf8cbcad55a7_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1d10cf8cbcad55a7_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_bd1c8bcfcd92794d_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_bd1c8bcfcd92794d_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_d437b15761f6e20b_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d437b15761f6e20b_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_9ae6898045213bc7_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_9ae6898045213bc7_fn_p,r2a_g_eee6bfb6e0ddbde9,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_c983f8c6cbd3c39b_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_c983f8c6cbd3c39b_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_577685fcf414c64b_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_577685fcf414c64b_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_db33e9ce593a5b9a_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_db33e9ce593a5b9a_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a66803ad669dc175_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a66803ad669dc175_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_696d6e3740bebfc8_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_696d6e3740bebfc8_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e96c838c1e5226f6_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_e96c838c1e5226f6_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_f04aae5c091faabb_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f04aae5c091faabb_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_3de291bdad136c41_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_3de291bdad136c41_fn_p,r2a_g_ab7dbaf82d843d29,r2a,UNIQUE,references,REFUTES,REFUTES,ok
+r2a_e_c59ab5274a4ac708_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_c59ab5274a4ac708_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_51b6fd1a01d36df1_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_51b6fd1a01d36df1_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_384c464d911fa4bf_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_384c464d911fa4bf_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_4ed56c7b6d2cdd29_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_4ed56c7b6d2cdd29_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_46bac1b67a2d036f_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_46bac1b67a2d036f_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_fd5312eaea76ca90_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_fd5312eaea76ca90_fn_p,r2a_g_49d854ca80eb5be4,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_97446956aaf489e5_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_97446956aaf489e5_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_8c6113fb878e2fb1_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_8c6113fb878e2fb1_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_34195d7965016fc3_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_34195d7965016fc3_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e36688abb45d3aa0_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_e36688abb45d3aa0_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_81615becd213ab49_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,SUPPORTS,SUPPORTS,ok
+r2a_e_81615becd213ab49_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,REFUTES,REFUTES,ok
+r2a_e_f01eb2b178776c9f_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f01eb2b178776c9f_fn_p,r2a_g_68b95fc0b7ff7fb7,r2a,LOOKALIKE,references,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b7cb5ed286468f1f_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_b7cb5ed286468f1f_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_644967cc48d56b08_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_644967cc48d56b08_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_a22dfe4da4478457_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_a22dfe4da4478457_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_1259f0e544209862_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1259f0e544209862_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1fde3984b08e68e9_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_1fde3984b08e68e9_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_71ea4235c3df7b51_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_71ea4235c3df7b51_fn_p,r2a_g_0a26041c58a4d771,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f491d220d45d65f8_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_f491d220d45d65f8_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_66aac7fa7c48a00a_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_66aac7fa7c48a00a_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_30dd6de6f0d68233_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_30dd6de6f0d68233_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_570d201c0593fa2a_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_570d201c0593fa2a_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d5b21a51414873e5_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_d5b21a51414873e5_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,REFUTES,REFUTES,ok
+r2a_e_f45a62a896640a71_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f45a62a896640a71_fn_p,r2a_g_21a040f0577262ef,r2a,PRESUP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f0835ed6f6bc3c7c_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f0835ed6f6bc3c7c_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_7501b896a10cee13_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_7501b896a10cee13_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_2281904ef80be23a_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_2281904ef80be23a_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0a52dc8075abe2d4_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_0a52dc8075abe2d4_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_82ad1484e3f0dcd8_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_82ad1484e3f0dcd8_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_891504a6615b16a8_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_891504a6615b16a8_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_fe527a9e2097a797_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_fe527a9e2097a797_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a8432c60b1daa267_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_a8432c60b1daa267_fn_p,r2a_g_9f77975d9b1baa02,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_084fcc346279c258_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_084fcc346279c258_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_7e511c5ad0a9a1a7_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_7e511c5ad0a9a1a7_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_87260368ec001e36_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_87260368ec001e36_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_3f9d45d2e8195dcc_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_3f9d45d2e8195dcc_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_e6a13dd07dea569a_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e6a13dd07dea569a_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_abdd085764da8b87_covering_cc_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_abdd085764da8b87_covering_cc_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_abdd085764da8b87_as_of_cc_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_x_g_abdd085764da8b87_as_of_cc_fn_p,r2a_g_abdd085764da8b87,r2a,TEMPSCOPE,sources,REFUTES,NOT ENOUGH INFO,ok
+r2a_e_0b59ff978a63cec6_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0b59ff978a63cec6_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_ad18188a5fd19123_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_ad18188a5fd19123_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_e1abccdf300b1f2a_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e1abccdf300b1f2a_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b4beba2594a4228d_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_b4beba2594a4228d_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_700c6f2321e7dcbf_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_700c6f2321e7dcbf_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_babcda9b7a4df55f_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_babcda9b7a4df55f_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a31f559576eed132_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a31f559576eed132_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_bbde8623a85ffa2d_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_bbde8623a85ffa2d_fn_p,r2a_g_3be66167d05e9ba9,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_26bcde5697500862_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_26bcde5697500862_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_ad310b6025af6460_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_ad310b6025af6460_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_8f975812bebded7e_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_8f975812bebded7e_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_5f2b4e4ff0368d9c_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_5f2b4e4ff0368d9c_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_fbcbe604cb6d49d2_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_fbcbe604cb6d49d2_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_f136b694bdb24ded_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_f136b694bdb24ded_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_85dc6795eeea4770_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_85dc6795eeea4770_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_cc8a82903d8adef4_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_cc8a82903d8adef4_fn_p,r2a_g_7fc396ee1f9dc235,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_22e68eca251d1c5f_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_22e68eca251d1c5f_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_6c5218c1a65145bc_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_6c5218c1a65145bc_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_2a5475ac122ec9e1_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_2a5475ac122ec9e1_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_4191d0276c3a27e5_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_4191d0276c3a27e5_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_b8394e5a4096fb74_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_b8394e5a4096fb74_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_25137f2798b75f52_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_25137f2798b75f52_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a9e6f867de40f97d_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a9e6f867de40f97d_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_6bf8f5a1615c6823_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_6bf8f5a1615c6823_fn_p,r2a_g_0dffa00457024efd,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_7cefef79f77a1baa_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_7cefef79f77a1baa_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_5588137814ea95cb_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_5588137814ea95cb_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_00d76c496fc28031_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_00d76c496fc28031_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_00d2529ebc35824e_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_00d2529ebc35824e_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_d44f70aafb5e7d04_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_d44f70aafb5e7d04_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_6dd3b0baacb7c707_covering_cc_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_6dd3b0baacb7c707_covering_cc_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_6dd3b0baacb7c707_as_of_cc_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_x_g_6dd3b0baacb7c707_as_of_cc_fn_p,r2a_g_6dd3b0baacb7c707,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_a1747c7aa74c7832_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a1747c7aa74c7832_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_70ecd81fd6a68023_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_70ecd81fd6a68023_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_24f92e381fa3e52d_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_24f92e381fa3e52d_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_deebbd96e19ddd3c_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_deebbd96e19ddd3c_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_bf151c9cf640d647_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_bf151c9cf640d647_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_546098ad6200b10e_covering_cc_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_546098ad6200b10e_covering_cc_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_546098ad6200b10e_as_of_cc_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_x_g_546098ad6200b10e_as_of_cc_fn_p,r2a_g_546098ad6200b10e,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_1c1c716cb3a103ab_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_1c1c716cb3a103ab_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0c23026ba3128178_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_0c23026ba3128178_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_788a775c09e0a4f0_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_788a775c09e0a4f0_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_a56cb0313220dc94_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_a56cb0313220dc94_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_242442a67a69c7dc_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_242442a67a69c7dc_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_797edd6d0f2164d0_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_797edd6d0f2164d0_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b1dd917168925d3e_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_b1dd917168925d3e_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_ec7e46b84c6eb302_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,REFUTES,REFUTES,ok
+r2a_e_ec7e46b84c6eb302_fn_p,r2a_g_709140eb6e00ff61,r2a,DENIAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_37a09c22ec98fd59_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_37a09c22ec98fd59_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_2d35c951beed7c0d_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_2d35c951beed7c0d_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_8151c2cd8fe6bf75_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_8151c2cd8fe6bf75_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_0e9e10f8d7f33097_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_e_0e9e10f8d7f33097_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_e_e973e959dccece7b_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_e_e973e959dccece7b_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_67aa2950adbbd1e0_covering_cc_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_67aa2950adbbd1e0_covering_cc_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_x_g_67aa2950adbbd1e0_as_of_cc_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,SUPPORTS,SUPPORTS,ok
+r2a_x_g_67aa2950adbbd1e0_as_of_cc_fn_p,r2a_g_67aa2950adbbd1e0,r2a,TEMPSCOPE,sources,REFUTES,REFUTES,ok
+r2a_ext_e_d79bb7dc438c7b0e_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_d79bb7dc438c7b0e_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_f28ba2b41fe484e9_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_f28ba2b41fe484e9_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_5aa581c54fd292e3_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_5aa581c54fd292e3_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_504b2a9b48974b60_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_504b2a9b48974b60_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_d095f9181bdbb4a3_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_d095f9181bdbb4a3_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_145c7c980820ec26_p,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_145c7c980820ec26_fn,r2a_g_ext_dd3d6da8ceecfe12,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_daebf38ef819d626_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_daebf38ef819d626_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_763584fb8a0d4583_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_763584fb8a0d4583_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_e37fc3c3c079efab_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_e37fc3c3c079efab_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_6f0703ae60fbb440_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,REFUTES,REFUTES,ok
+r2a_ext_e_6f0703ae60fbb440_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_b12c74aaad4cdfbe_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_b12c74aaad4cdfbe_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_8f590ef92ac94a0e_p,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_8f590ef92ac94a0e_fn,r2a_g_ext_458548d0dba54df9,r2a,CONJUNCTION,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_1c093a236bfacdee_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_1c093a236bfacdee_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_1d62262b8e6d05b3_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_1d62262b8e6d05b3_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_0d9bf71a67fdf70a_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_0d9bf71a67fdf70a_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_848573c1cafdcfe9_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_848573c1cafdcfe9_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_0f9fd3a362a933f0_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_0f9fd3a362a933f0_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_c4ebc15828c2e47a_p,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_c4ebc15828c2e47a_fn,r2a_g_rev2_0fc06d063b7716ba,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_1a15a1dd72c01792_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_1a15a1dd72c01792_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_b86770f7413e2b80_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_b86770f7413e2b80_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_18009665554a6981_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_18009665554a6981_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_97a52fa7b0af2750_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_97a52fa7b0af2750_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_fe9ae9e60ea51bb1_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_fe9ae9e60ea51bb1_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_da7e324a47c84155_p,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_da7e324a47c84155_fn,r2a_g_rev2_af049ad8f80958ca,r2a,UNIVERSAL,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_c81e7e7f46f254b7_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_c81e7e7f46f254b7_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_ext_e_15a5c95c7891b32c_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_15a5c95c7891b32c_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_ext_e_6286e1d0903d04c0_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_ext_e_6286e1d0903d04c0_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_c3f6e35d337701f7_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_ext_e_c3f6e35d337701f7_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_ext_e_779f0433f090b4c1_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_779f0433f090b4c1_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_d0deac2719b7bb9c_p,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_ext_e_d0deac2719b7bb9c_fn,r2a_g_ext_ca77044061730f45,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_c6b90bbbc12bd9ab_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_c6b90bbbc12bd9ab_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_61f3d438d9813675_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_61f3d438d9813675_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_8e233dff1bcb0194_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_8e233dff1bcb0194_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_69c9852b64eee307_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,REFUTES,REFUTES,ok
+r2a_rev2_e_69c9852b64eee307_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,SUPPORTS,SUPPORTS,ok
+r2a_rev2_e_c02b69f056bf3e73_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_c02b69f056bf3e73_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_0a784ea108928b2f_p,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok
+r2a_rev2_e_0a784ea108928b2f_fn,r2a_g_rev2_8b5f99ecda435ade,r2a,MULTIHOP,sources,NOT ENOUGH INFO,NOT ENOUGH INFO,ok

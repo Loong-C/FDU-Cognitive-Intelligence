@@ -26,6 +26,10 @@ htmlcov/
 Thumbs.db
 ~$*
 
+# Local second-round delivery and course handout
+/data/raw/benchmark_1209/data.jsonl
+/docs/references/PJ要求2026.docx
+
 # Generated runs, predictions, logs and model weights
 /outputs/*
 !/outputs/.gitkeep

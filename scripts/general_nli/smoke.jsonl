@@ -1,0 +1,3 @@
+{"id":"smoke-a","claim":"An object in the drawer is made of glass.","evidence":"The drawer contains a single glass bead."}
+{"id":"smoke-b","claim":"The meeting finished before the alarm sounded.","evidence":"The alarm sounded before the meeting finished."}
+{"id":"smoke-c","claim":"Jo paid for breakfast.","evidence":"Jo and Robin sat at the same table at breakfast."}
